@@ -1,0 +1,4 @@
+user_segment,users,avg_streams_per_user,avg_minutes_per_user,avg_completion_pct
+Active Paid,660,29.9,96.3,84.53
+Churned Paid,156,14.4,41.1,68.03
+Free Tier,1684,11.0,30.4,60.34

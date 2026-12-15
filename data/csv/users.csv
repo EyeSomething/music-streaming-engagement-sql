@@ -1,0 +1,2501 @@
+user_id,signup_date,country,acquisition_channel,age_group
+1,2025-03-08,Canada,Referral,35-44
+2,2025-08-13,Canada,Referral,35-44
+3,2025-10-09,UK,Referral,25-34
+4,2025-01-28,US,Referral,18-24
+5,2025-10-09,Australia,Influencer,35-44
+6,2025-02-08,Germany,Organic Search,25-34
+7,2025-09-01,US,Referral,18-24
+8,2025-05-30,UK,Paid Social,25-34
+9,2025-01-09,US,Influencer,35-44
+10,2025-09-08,UK,Organic Search,25-34
+11,2025-01-31,US,Organic Search,35-44
+12,2025-09-24,US,Paid Social,25-34
+13,2025-08-13,Australia,Referral,25-34
+14,2025-07-29,US,Organic Search,25-34
+15,2025-08-18,US,App Store,18-24
+16,2025-01-29,US,App Store,45+
+17,2025-09-29,UK,Organic Search,18-24
+18,2025-02-10,US,Referral,18-24
+19,2025-10-22,Australia,Paid Social,35-44
+20,2025-11-26,Canada,App Store,25-34
+21,2025-07-22,US,Paid Social,35-44
+22,2025-04-24,UK,Paid Social,25-34
+23,2025-01-13,US,App Store,45+
+24,2025-10-08,US,Organic Search,25-34
+25,2025-09-25,US,Referral,45+
+26,2025-05-09,US,Referral,18-24
+27,2025-07-28,US,Referral,35-44
+28,2025-02-18,US,Paid Social,25-34
+29,2025-01-04,Germany,Paid Social,18-24
+30,2025-01-25,US,Influencer,45+
+31,2025-09-18,US,Organic Search,18-24
+32,2025-10-26,US,Organic Search,18-24
+33,2025-01-30,UK,Referral,25-34
+34,2025-10-25,US,Organic Search,18-24
+35,2025-11-15,Australia,Organic Search,18-24
+36,2025-04-18,UK,App Store,25-34
+37,2025-09-07,US,Paid Social,18-24
+38,2025-05-22,Canada,Referral,45+
+39,2025-11-08,US,Organic Search,45+
+40,2025-10-01,Australia,Organic Search,18-24
+41,2025-10-11,US,Paid Social,25-34
+42,2025-09-15,US,Referral,25-34
+43,2025-07-10,US,Influencer,45+
+44,2025-04-30,Australia,Referral,25-34
+45,2025-08-02,US,Referral,18-24
+46,2025-05-17,US,Paid Social,18-24
+47,2025-09-06,Canada,Organic Search,35-44
+48,2025-04-09,US,Paid Social,18-24
+49,2025-02-25,Australia,App Store,45+
+50,2025-06-04,UK,Organic Search,18-24
+51,2025-10-12,US,App Store,35-44
+52,2025-07-06,US,Paid Social,25-34
+53,2025-02-08,US,Organic Search,45+
+54,2025-11-25,Germany,Paid Social,45+
+55,2025-01-09,UK,Referral,35-44
+56,2025-06-04,Germany,Organic Search,18-24
+57,2025-08-05,Australia,Organic Search,35-44
+58,2025-01-31,Canada,Influencer,25-34
+59,2025-01-09,US,Influencer,18-24
+60,2025-05-21,US,Paid Social,45+
+61,2025-07-09,UK,Paid Social,35-44
+62,2025-09-16,Germany,Paid Social,18-24
+63,2025-02-19,UK,Referral,18-24
+64,2025-09-06,Germany,Paid Social,18-24
+65,2025-04-22,US,Organic Search,18-24
+66,2025-03-17,US,Organic Search,25-34
+67,2025-02-25,Germany,Organic Search,18-24
+68,2025-01-24,US,App Store,45+
+69,2025-10-01,US,App Store,45+
+70,2025-05-14,Australia,Influencer,45+
+71,2025-01-30,Canada,Organic Search,45+
+72,2025-07-02,UK,App Store,25-34
+73,2025-04-19,UK,App Store,45+
+74,2025-08-19,US,Paid Social,18-24
+75,2025-06-08,UK,Influencer,35-44
+76,2025-10-21,Australia,Organic Search,35-44
+77,2025-05-17,UK,App Store,18-24
+78,2025-02-21,Germany,App Store,25-34
+79,2025-01-30,US,Paid Social,45+
+80,2025-06-05,US,Referral,25-34
+81,2025-07-05,Germany,Paid Social,35-44
+82,2025-03-06,UK,App Store,18-24
+83,2025-07-30,US,App Store,35-44
+84,2025-03-08,US,Organic Search,25-34
+85,2025-09-08,UK,Influencer,45+
+86,2025-07-22,US,Paid Social,35-44
+87,2025-02-21,UK,Influencer,18-24
+88,2025-10-11,Germany,Paid Social,18-24
+89,2025-10-19,UK,Paid Social,18-24
+90,2025-08-20,Germany,Organic Search,25-34
+91,2025-05-10,US,Influencer,35-44
+92,2025-08-19,US,Referral,18-24
+93,2025-01-31,Canada,Organic Search,25-34
+94,2025-11-01,Australia,Paid Social,18-24
+95,2025-07-01,US,Paid Social,18-24
+96,2025-07-06,Australia,App Store,25-34
+97,2025-03-21,Australia,App Store,25-34
+98,2025-09-03,US,Organic Search,18-24
+99,2025-11-12,Germany,Paid Social,45+
+100,2025-01-29,Australia,App Store,35-44
+101,2025-11-09,UK,Influencer,18-24
+102,2025-09-28,US,App Store,25-34
+103,2025-06-18,US,Paid Social,35-44
+104,2025-05-29,UK,Influencer,35-44
+105,2025-11-17,US,Influencer,18-24
+106,2025-09-19,UK,Organic Search,35-44
+107,2025-03-20,Germany,Referral,25-34
+108,2025-08-31,UK,App Store,25-34
+109,2025-11-18,Australia,Referral,35-44
+110,2025-04-21,US,Organic Search,18-24
+111,2025-05-29,UK,Organic Search,18-24
+112,2025-02-06,Germany,Influencer,45+
+113,2025-09-03,US,Referral,45+
+114,2025-01-26,Australia,Influencer,45+
+115,2025-03-21,UK,Organic Search,18-24
+116,2025-01-25,US,App Store,45+
+117,2025-02-10,US,Organic Search,25-34
+118,2025-02-18,US,Paid Social,25-34
+119,2025-08-11,Canada,Referral,25-34
+120,2025-11-21,Canada,Referral,18-24
+121,2025-01-31,US,Paid Social,18-24
+122,2025-01-22,US,Influencer,25-34
+123,2025-09-04,US,App Store,18-24
+124,2025-11-07,Germany,Paid Social,18-24
+125,2025-11-11,US,Referral,35-44
+126,2025-06-20,US,Paid Social,18-24
+127,2025-05-20,US,Organic Search,25-34
+128,2025-05-11,US,Influencer,35-44
+129,2025-06-18,US,Organic Search,25-34
+130,2025-04-28,US,Paid Social,18-24
+131,2025-07-06,US,Organic Search,35-44
+132,2025-05-27,Australia,Paid Social,35-44
+133,2025-10-06,Canada,Paid Social,25-34
+134,2025-03-02,US,Referral,25-34
+135,2025-03-01,US,Paid Social,45+
+136,2025-09-10,US,Organic Search,35-44
+137,2025-09-23,US,Influencer,45+
+138,2025-10-29,Canada,Paid Social,35-44
+139,2025-11-25,Australia,Referral,25-34
+140,2025-05-18,US,Organic Search,25-34
+141,2025-08-27,Canada,Organic Search,25-34
+142,2025-03-16,UK,Paid Social,18-24
+143,2025-05-04,UK,Paid Social,25-34
+144,2025-08-07,US,Influencer,35-44
+145,2025-11-12,US,Influencer,25-34
+146,2025-04-10,US,Paid Social,18-24
+147,2025-07-23,US,Referral,45+
+148,2025-02-26,US,Organic Search,45+
+149,2025-09-24,US,Paid Social,25-34
+150,2025-09-23,Canada,Paid Social,25-34
+151,2025-06-14,US,Organic Search,25-34
+152,2025-03-26,US,Paid Social,18-24
+153,2025-07-14,Germany,Referral,18-24
+154,2025-11-11,UK,Referral,25-34
+155,2025-01-09,US,Organic Search,35-44
+156,2025-11-17,US,Referral,25-34
+157,2025-02-26,Germany,Referral,25-34
+158,2025-06-11,US,Organic Search,18-24
+159,2025-09-03,Canada,App Store,35-44
+160,2025-03-09,Germany,Referral,18-24
+161,2025-01-15,US,Organic Search,18-24
+162,2025-06-26,US,Paid Social,18-24
+163,2025-09-21,US,Organic Search,25-34
+164,2025-11-03,US,Organic Search,45+
+165,2025-02-22,US,App Store,25-34
+166,2025-01-03,US,Organic Search,18-24
+167,2025-01-02,Canada,App Store,18-24
+168,2025-09-19,UK,Referral,35-44
+169,2025-05-11,Canada,Organic Search,35-44
+170,2025-10-01,Germany,Paid Social,25-34
+171,2025-02-09,US,Organic Search,35-44
+172,2025-08-11,US,App Store,18-24
+173,2025-07-25,Australia,App Store,18-24
+174,2025-11-03,Germany,Paid Social,18-24
+175,2025-08-02,Germany,Paid Social,18-24
+176,2025-04-15,Germany,App Store,18-24
+177,2025-03-25,Australia,Organic Search,35-44
+178,2025-04-20,UK,Influencer,45+
+179,2025-09-24,US,Influencer,35-44
+180,2025-10-02,US,Organic Search,18-24
+181,2025-09-14,US,Influencer,25-34
+182,2025-06-15,Australia,Influencer,45+
+183,2025-10-08,US,Influencer,25-34
+184,2025-11-14,Canada,App Store,35-44
+185,2025-03-12,US,Organic Search,18-24
+186,2025-10-12,Canada,Paid Social,18-24
+187,2025-09-30,Australia,App Store,25-34
+188,2025-01-08,Germany,Influencer,18-24
+189,2025-06-24,US,Influencer,25-34
+190,2025-03-07,US,Organic Search,18-24
+191,2025-07-12,US,Paid Social,45+
+192,2025-03-11,UK,Organic Search,45+
+193,2025-07-20,Australia,Influencer,25-34
+194,2025-04-08,US,Influencer,18-24
+195,2025-05-19,UK,Paid Social,45+
+196,2025-10-03,US,Organic Search,35-44
+197,2025-09-28,US,Paid Social,18-24
+198,2025-10-11,UK,Paid Social,35-44
+199,2025-02-13,US,Paid Social,35-44
+200,2025-08-05,US,Organic Search,18-24
+201,2025-04-23,UK,App Store,25-34
+202,2025-02-17,Australia,Influencer,25-34
+203,2025-02-23,Australia,Paid Social,35-44
+204,2025-10-31,UK,Organic Search,25-34
+205,2025-06-28,Canada,Organic Search,35-44
+206,2025-06-27,US,Paid Social,25-34
+207,2025-04-06,Canada,Paid Social,35-44
+208,2025-08-21,US,Paid Social,25-34
+209,2025-10-14,US,Influencer,25-34
+210,2025-05-20,Germany,Influencer,25-34
+211,2025-10-30,Canada,Referral,18-24
+212,2025-06-15,US,App Store,25-34
+213,2025-08-25,Canada,Organic Search,18-24
+214,2025-01-12,UK,Organic Search,35-44
+215,2025-10-14,UK,App Store,35-44
+216,2025-03-16,US,Influencer,18-24
+217,2025-03-25,Canada,Organic Search,18-24
+218,2025-05-26,US,App Store,25-34
+219,2025-08-31,US,Organic Search,18-24
+220,2025-09-29,Canada,Organic Search,45+
+221,2025-01-18,US,Organic Search,25-34
+222,2025-09-15,Australia,Organic Search,18-24
+223,2025-01-07,US,Paid Social,25-34
+224,2025-07-25,US,Influencer,35-44
+225,2025-03-09,Germany,Influencer,18-24
+226,2025-05-10,US,Paid Social,25-34
+227,2025-09-24,UK,Referral,18-24
+228,2025-01-13,US,App Store,25-34
+229,2025-06-24,UK,Influencer,35-44
+230,2025-05-08,UK,Influencer,18-24
+231,2025-07-11,Canada,Paid Social,35-44
+232,2025-07-14,US,Paid Social,18-24
+233,2025-06-28,Germany,App Store,25-34
+234,2025-01-16,US,Referral,18-24
+235,2025-09-26,UK,Organic Search,35-44
+236,2025-05-02,US,Organic Search,35-44
+237,2025-06-22,Germany,Paid Social,18-24
+238,2025-08-02,Canada,Influencer,25-34
+239,2025-03-27,UK,Referral,18-24
+240,2025-01-24,UK,App Store,25-34
+241,2025-11-15,Germany,Influencer,18-24
+242,2025-10-17,US,App Store,45+
+243,2025-03-02,UK,App Store,25-34
+244,2025-03-21,US,Referral,18-24
+245,2025-09-27,UK,Organic Search,18-24
+246,2025-06-25,US,App Store,25-34
+247,2025-06-07,Canada,Influencer,25-34
+248,2025-05-19,US,Organic Search,18-24
+249,2025-10-18,Australia,Organic Search,25-34
+250,2025-02-05,US,Organic Search,18-24
+251,2025-04-20,UK,Paid Social,18-24
+252,2025-09-02,Australia,Organic Search,25-34
+253,2025-05-28,US,Organic Search,25-34
+254,2025-07-26,Australia,Referral,25-34
+255,2025-04-25,Canada,Referral,45+
+256,2025-03-04,US,Influencer,18-24
+257,2025-08-09,Germany,Paid Social,18-24
+258,2025-09-08,US,Paid Social,35-44
+259,2025-01-01,UK,Paid Social,18-24
+260,2025-05-18,US,App Store,25-34
+261,2025-07-01,Germany,Influencer,35-44
+262,2025-07-19,US,Organic Search,18-24
+263,2025-10-18,Canada,Referral,25-34
+264,2025-08-20,US,App Store,45+
+265,2025-08-26,Canada,Paid Social,35-44
+266,2025-05-11,Australia,Referral,18-24
+267,2025-09-24,UK,Referral,18-24
+268,2025-09-24,US,App Store,25-34
+269,2025-01-02,Australia,Organic Search,18-24
+270,2025-07-23,US,Paid Social,35-44
+271,2025-03-01,UK,Organic Search,18-24
+272,2025-02-10,UK,App Store,25-34
+273,2025-09-16,US,Organic Search,18-24
+274,2025-05-05,US,Organic Search,45+
+275,2025-08-21,Australia,App Store,35-44
+276,2025-10-19,US,Referral,45+
+277,2025-06-16,US,Organic Search,25-34
+278,2025-09-28,US,Paid Social,25-34
+279,2025-04-30,Australia,Paid Social,25-34
+280,2025-05-23,US,Organic Search,25-34
+281,2025-05-01,US,Referral,18-24
+282,2025-01-19,UK,App Store,25-34
+283,2025-06-21,US,Referral,18-24
+284,2025-09-08,Australia,Referral,25-34
+285,2025-07-31,US,Influencer,45+
+286,2025-04-19,Canada,Referral,45+
+287,2025-10-20,US,Influencer,45+
+288,2025-05-16,Canada,App Store,25-34
+289,2025-04-09,UK,App Store,18-24
+290,2025-10-13,Canada,Paid Social,45+
+291,2025-08-11,US,Paid Social,25-34
+292,2025-11-17,US,Paid Social,18-24
+293,2025-09-05,US,Influencer,25-34
+294,2025-08-27,US,Organic Search,35-44
+295,2025-10-01,US,Influencer,25-34
+296,2025-02-22,US,App Store,35-44
+297,2025-04-18,US,App Store,18-24
+298,2025-09-25,US,Influencer,18-24
+299,2025-04-03,Canada,Organic Search,18-24
+300,2025-10-07,US,Referral,35-44
+301,2025-07-03,US,Referral,25-34
+302,2025-07-23,US,Referral,25-34
+303,2025-09-04,UK,Referral,18-24
+304,2025-09-23,UK,Referral,45+
+305,2025-11-10,US,App Store,25-34
+306,2025-05-24,Canada,Organic Search,25-34
+307,2025-01-10,Australia,Influencer,35-44
+308,2025-11-21,Germany,App Store,25-34
+309,2025-01-01,US,Influencer,35-44
+310,2025-06-28,Canada,Organic Search,35-44
+311,2025-09-03,US,Paid Social,25-34
+312,2025-05-09,US,Organic Search,25-34
+313,2025-07-27,US,App Store,18-24
+314,2025-10-01,US,Organic Search,18-24
+315,2025-03-24,US,Organic Search,45+
+316,2025-03-13,Canada,Paid Social,25-34
+317,2025-06-08,Canada,Influencer,25-34
+318,2025-10-18,US,Paid Social,18-24
+319,2025-10-19,UK,Organic Search,35-44
+320,2025-06-26,Germany,Paid Social,45+
+321,2025-06-28,Germany,Paid Social,18-24
+322,2025-03-15,Australia,Influencer,25-34
+323,2025-04-06,Canada,Referral,45+
+324,2025-06-05,US,App Store,18-24
+325,2025-08-07,US,Organic Search,18-24
+326,2025-03-24,Germany,Influencer,25-34
+327,2025-06-29,UK,Organic Search,45+
+328,2025-11-27,UK,Influencer,35-44
+329,2025-10-05,US,Influencer,35-44
+330,2025-03-21,US,Paid Social,45+
+331,2025-02-10,Australia,Paid Social,35-44
+332,2025-02-13,US,Influencer,45+
+333,2025-01-25,UK,Influencer,25-34
+334,2025-04-07,US,App Store,35-44
+335,2025-09-27,US,Organic Search,35-44
+336,2025-10-07,US,Organic Search,25-34
+337,2025-10-31,Canada,Referral,25-34
+338,2025-05-31,UK,Organic Search,25-34
+339,2025-06-14,UK,App Store,18-24
+340,2025-08-03,US,Referral,45+
+341,2025-07-07,Germany,Organic Search,35-44
+342,2025-04-30,US,App Store,45+
+343,2025-03-06,Australia,Paid Social,25-34
+344,2025-02-01,Australia,Paid Social,18-24
+345,2025-06-11,UK,Referral,18-24
+346,2025-06-05,US,App Store,18-24
+347,2025-10-14,US,Paid Social,25-34
+348,2025-05-30,Canada,Organic Search,25-34
+349,2025-08-14,US,App Store,25-34
+350,2025-05-15,US,Paid Social,18-24
+351,2025-07-21,Canada,Organic Search,25-34
+352,2025-04-25,UK,Influencer,18-24
+353,2025-06-25,UK,Paid Social,25-34
+354,2025-04-17,US,Paid Social,45+
+355,2025-11-26,US,App Store,25-34
+356,2025-06-27,US,Paid Social,18-24
+357,2025-03-27,Australia,App Store,25-34
+358,2025-04-01,Australia,App Store,45+
+359,2025-01-23,US,Influencer,18-24
+360,2025-02-15,US,Paid Social,45+
+361,2025-06-17,Australia,Influencer,25-34
+362,2025-05-11,US,Organic Search,25-34
+363,2025-07-30,Germany,Organic Search,25-34
+364,2025-07-07,UK,Referral,25-34
+365,2025-05-24,UK,Influencer,18-24
+366,2025-07-13,US,Referral,25-34
+367,2025-10-10,UK,App Store,25-34
+368,2025-07-13,UK,Organic Search,18-24
+369,2025-10-17,US,Paid Social,25-34
+370,2025-02-26,UK,Paid Social,45+
+371,2025-05-18,US,Organic Search,45+
+372,2025-01-21,Canada,Organic Search,25-34
+373,2025-06-02,US,Referral,18-24
+374,2025-05-22,Australia,Referral,45+
+375,2025-01-29,UK,Paid Social,35-44
+376,2025-06-26,US,Paid Social,18-24
+377,2025-03-28,Germany,Referral,35-44
+378,2025-01-21,US,App Store,25-34
+379,2025-03-09,UK,Influencer,35-44
+380,2025-08-29,Germany,Referral,18-24
+381,2025-07-10,Canada,Paid Social,18-24
+382,2025-01-30,US,Paid Social,18-24
+383,2025-08-31,US,Paid Social,35-44
+384,2025-03-10,US,Paid Social,18-24
+385,2025-10-03,US,Paid Social,45+
+386,2025-11-06,Germany,App Store,25-34
+387,2025-05-17,UK,App Store,25-34
+388,2025-07-25,US,Organic Search,45+
+389,2025-08-29,US,Paid Social,25-34
+390,2025-01-24,Australia,Paid Social,18-24
+391,2025-05-05,US,Paid Social,18-24
+392,2025-03-09,US,Organic Search,35-44
+393,2025-04-27,US,Organic Search,18-24
+394,2025-04-19,US,Organic Search,18-24
+395,2025-11-20,US,Paid Social,18-24
+396,2025-01-18,Australia,Paid Social,45+
+397,2025-08-17,UK,Paid Social,18-24
+398,2025-05-27,UK,App Store,35-44
+399,2025-01-30,US,App Store,25-34
+400,2025-07-13,US,App Store,25-34
+401,2025-04-21,Australia,Organic Search,25-34
+402,2025-05-21,UK,Paid Social,18-24
+403,2025-04-29,UK,Paid Social,35-44
+404,2025-03-28,US,Referral,25-34
+405,2025-04-14,Germany,Organic Search,18-24
+406,2025-09-21,Canada,Paid Social,25-34
+407,2025-01-10,US,Paid Social,35-44
+408,2025-01-11,Canada,App Store,25-34
+409,2025-09-21,Germany,Referral,25-34
+410,2025-08-14,US,Referral,45+
+411,2025-04-04,US,Paid Social,18-24
+412,2025-04-14,US,Organic Search,18-24
+413,2025-03-16,US,Organic Search,35-44
+414,2025-05-11,UK,Referral,25-34
+415,2025-08-23,Germany,Organic Search,18-24
+416,2025-04-30,UK,App Store,25-34
+417,2025-01-28,UK,Organic Search,18-24
+418,2025-04-10,UK,Influencer,18-24
+419,2025-06-23,UK,Organic Search,25-34
+420,2025-07-20,UK,Organic Search,25-34
+421,2025-02-25,US,Organic Search,18-24
+422,2025-11-25,US,App Store,25-34
+423,2025-11-22,US,Paid Social,25-34
+424,2025-02-20,US,App Store,25-34
+425,2025-07-05,US,Referral,18-24
+426,2025-05-16,US,Organic Search,35-44
+427,2025-01-10,UK,Organic Search,35-44
+428,2025-05-09,Australia,Referral,25-34
+429,2025-10-29,US,App Store,25-34
+430,2025-02-07,Canada,Influencer,18-24
+431,2025-03-03,US,Influencer,25-34
+432,2025-10-26,UK,Organic Search,25-34
+433,2025-08-02,US,App Store,35-44
+434,2025-06-13,Canada,Organic Search,25-34
+435,2025-07-04,US,Referral,25-34
+436,2025-01-10,Germany,Organic Search,25-34
+437,2025-02-02,Germany,App Store,45+
+438,2025-09-20,Canada,App Store,25-34
+439,2025-11-02,UK,Paid Social,25-34
+440,2025-01-31,US,Paid Social,25-34
+441,2025-09-26,US,Influencer,18-24
+442,2025-06-24,UK,Organic Search,25-34
+443,2025-01-14,UK,Organic Search,35-44
+444,2025-07-25,Germany,Paid Social,45+
+445,2025-02-26,UK,Influencer,25-34
+446,2025-04-28,US,Referral,18-24
+447,2025-08-23,UK,Organic Search,18-24
+448,2025-03-11,Germany,Organic Search,45+
+449,2025-10-07,Australia,Influencer,45+
+450,2025-04-08,Germany,Paid Social,25-34
+451,2025-01-13,US,Influencer,18-24
+452,2025-06-14,US,Organic Search,35-44
+453,2025-09-24,Canada,Organic Search,35-44
+454,2025-05-12,Australia,App Store,18-24
+455,2025-07-01,US,App Store,18-24
+456,2025-05-02,US,Referral,25-34
+457,2025-11-11,US,App Store,25-34
+458,2025-04-08,Australia,Referral,25-34
+459,2025-06-20,US,Organic Search,25-34
+460,2025-04-17,US,Paid Social,45+
+461,2025-09-10,US,App Store,25-34
+462,2025-02-13,US,Referral,18-24
+463,2025-06-02,US,Referral,35-44
+464,2025-01-15,Canada,Referral,18-24
+465,2025-09-24,US,Influencer,25-34
+466,2025-03-30,US,Organic Search,25-34
+467,2025-04-06,US,App Store,35-44
+468,2025-05-31,US,Influencer,18-24
+469,2025-04-21,US,Influencer,25-34
+470,2025-09-01,Germany,Organic Search,35-44
+471,2025-11-09,US,Influencer,18-24
+472,2025-08-08,Canada,Referral,35-44
+473,2025-04-14,US,Referral,25-34
+474,2025-01-27,UK,Organic Search,45+
+475,2025-08-23,Canada,Paid Social,25-34
+476,2025-06-30,US,Referral,45+
+477,2025-06-01,US,Paid Social,25-34
+478,2025-04-03,US,Organic Search,45+
+479,2025-09-14,US,Paid Social,45+
+480,2025-07-27,US,App Store,18-24
+481,2025-02-01,Australia,App Store,18-24
+482,2025-11-05,UK,Paid Social,18-24
+483,2025-06-19,Canada,App Store,35-44
+484,2025-02-25,Canada,Influencer,18-24
+485,2025-09-17,UK,App Store,45+
+486,2025-05-15,Australia,Influencer,45+
+487,2025-09-23,Canada,Organic Search,25-34
+488,2025-01-25,Canada,Referral,25-34
+489,2025-02-14,Canada,Organic Search,45+
+490,2025-09-01,US,Referral,18-24
+491,2025-10-27,UK,Referral,35-44
+492,2025-06-28,US,Organic Search,45+
+493,2025-08-05,UK,Organic Search,18-24
+494,2025-10-18,UK,Referral,18-24
+495,2025-09-26,Canada,App Store,25-34
+496,2025-11-08,UK,App Store,25-34
+497,2025-03-05,Canada,Paid Social,35-44
+498,2025-07-24,UK,Paid Social,45+
+499,2025-07-07,Australia,Influencer,18-24
+500,2025-11-26,Canada,Paid Social,25-34
+501,2025-06-19,Germany,Organic Search,18-24
+502,2025-06-06,Australia,Paid Social,35-44
+503,2025-09-02,US,Paid Social,18-24
+504,2025-11-04,Germany,Paid Social,25-34
+505,2025-09-16,Australia,Paid Social,25-34
+506,2025-07-13,US,Referral,18-24
+507,2025-01-23,US,Organic Search,25-34
+508,2025-05-05,Canada,Paid Social,25-34
+509,2025-09-24,US,Referral,18-24
+510,2025-06-10,Canada,Referral,35-44
+511,2025-05-10,US,Paid Social,25-34
+512,2025-04-27,UK,Organic Search,25-34
+513,2025-09-28,US,Paid Social,18-24
+514,2025-02-05,Australia,Referral,45+
+515,2025-02-11,Germany,App Store,18-24
+516,2025-10-05,US,App Store,45+
+517,2025-03-04,UK,Organic Search,18-24
+518,2025-04-20,US,Influencer,25-34
+519,2025-06-01,US,Influencer,35-44
+520,2025-11-01,US,Referral,18-24
+521,2025-09-19,US,App Store,25-34
+522,2025-06-24,UK,Paid Social,18-24
+523,2025-08-28,US,Organic Search,25-34
+524,2025-04-25,UK,Paid Social,35-44
+525,2025-07-18,US,Organic Search,25-34
+526,2025-03-14,Australia,Referral,25-34
+527,2025-02-11,Australia,App Store,35-44
+528,2025-04-22,UK,Paid Social,25-34
+529,2025-10-06,US,Paid Social,25-34
+530,2025-06-18,US,App Store,25-34
+531,2025-08-01,US,Referral,18-24
+532,2025-08-28,Germany,Organic Search,25-34
+533,2025-03-17,US,Organic Search,25-34
+534,2025-02-25,Canada,Referral,18-24
+535,2025-03-02,Canada,Referral,25-34
+536,2025-07-20,US,Referral,25-34
+537,2025-09-27,US,Paid Social,18-24
+538,2025-11-23,Germany,Influencer,18-24
+539,2025-09-28,UK,Paid Social,25-34
+540,2025-04-16,UK,Paid Social,18-24
+541,2025-10-02,UK,Referral,25-34
+542,2025-11-21,US,Referral,25-34
+543,2025-11-23,UK,Paid Social,45+
+544,2025-07-07,US,Organic Search,18-24
+545,2025-06-25,US,Paid Social,25-34
+546,2025-02-23,Germany,Influencer,25-34
+547,2025-04-05,US,Paid Social,35-44
+548,2025-10-07,Canada,Organic Search,45+
+549,2025-05-17,UK,App Store,25-34
+550,2025-02-24,UK,Organic Search,45+
+551,2025-05-04,Germany,Organic Search,18-24
+552,2025-11-04,US,Organic Search,35-44
+553,2025-10-14,UK,Organic Search,45+
+554,2025-06-07,US,Referral,45+
+555,2025-08-09,US,Paid Social,18-24
+556,2025-01-18,US,Paid Social,25-34
+557,2025-06-20,UK,App Store,25-34
+558,2025-04-08,US,Paid Social,18-24
+559,2025-04-30,Germany,Referral,35-44
+560,2025-11-19,Germany,Organic Search,25-34
+561,2025-11-22,UK,Organic Search,25-34
+562,2025-05-17,US,Paid Social,45+
+563,2025-07-01,Germany,Organic Search,35-44
+564,2025-11-06,Germany,Paid Social,18-24
+565,2025-09-09,US,Paid Social,35-44
+566,2025-09-25,UK,Organic Search,45+
+567,2025-01-15,UK,App Store,35-44
+568,2025-06-20,US,Influencer,18-24
+569,2025-04-10,US,Paid Social,35-44
+570,2025-05-22,Canada,Paid Social,25-34
+571,2025-08-06,Germany,App Store,25-34
+572,2025-02-22,US,Organic Search,35-44
+573,2025-09-12,Germany,Referral,35-44
+574,2025-03-15,US,Paid Social,18-24
+575,2025-04-26,US,Paid Social,25-34
+576,2025-09-14,Germany,Organic Search,25-34
+577,2025-06-05,US,Referral,18-24
+578,2025-10-18,US,Referral,18-24
+579,2025-08-16,US,Paid Social,18-24
+580,2025-08-25,US,Paid Social,25-34
+581,2025-10-09,Canada,Paid Social,45+
+582,2025-02-17,UK,Organic Search,35-44
+583,2025-09-16,US,Paid Social,35-44
+584,2025-06-10,UK,Organic Search,18-24
+585,2025-06-12,US,App Store,45+
+586,2025-05-09,Australia,Paid Social,18-24
+587,2025-05-31,Australia,Paid Social,18-24
+588,2025-08-03,UK,Referral,18-24
+589,2025-06-10,US,Influencer,35-44
+590,2025-05-31,US,Paid Social,35-44
+591,2025-02-11,Canada,Referral,45+
+592,2025-06-14,US,Referral,25-34
+593,2025-07-27,Germany,Referral,18-24
+594,2025-02-17,US,Paid Social,25-34
+595,2025-02-06,US,Referral,45+
+596,2025-09-19,Australia,App Store,35-44
+597,2025-05-22,US,Referral,25-34
+598,2025-05-21,US,App Store,18-24
+599,2025-11-10,US,Organic Search,18-24
+600,2025-10-21,Germany,App Store,35-44
+601,2025-08-02,Germany,Paid Social,25-34
+602,2025-05-22,UK,Organic Search,35-44
+603,2025-08-30,US,Referral,25-34
+604,2025-04-15,US,Referral,35-44
+605,2025-11-25,Australia,App Store,35-44
+606,2025-09-01,UK,Referral,18-24
+607,2025-10-14,Australia,Influencer,25-34
+608,2025-11-07,US,Organic Search,25-34
+609,2025-02-04,Germany,Organic Search,18-24
+610,2025-01-27,US,Organic Search,25-34
+611,2025-04-03,US,Organic Search,25-34
+612,2025-02-07,UK,Referral,35-44
+613,2025-01-05,US,Influencer,25-34
+614,2025-04-20,Germany,App Store,25-34
+615,2025-02-03,US,Organic Search,18-24
+616,2025-01-11,UK,Organic Search,35-44
+617,2025-06-18,US,Referral,18-24
+618,2025-11-19,US,Referral,18-24
+619,2025-06-22,US,App Store,35-44
+620,2025-10-26,US,App Store,45+
+621,2025-09-11,UK,Organic Search,25-34
+622,2025-06-29,US,Paid Social,25-34
+623,2025-09-17,US,App Store,18-24
+624,2025-04-16,Canada,Organic Search,18-24
+625,2025-07-09,Australia,Organic Search,18-24
+626,2025-01-10,US,App Store,18-24
+627,2025-06-18,Germany,Influencer,35-44
+628,2025-11-27,US,Referral,18-24
+629,2025-01-26,UK,Paid Social,25-34
+630,2025-03-12,Canada,Referral,45+
+631,2025-07-22,UK,App Store,18-24
+632,2025-11-22,US,Influencer,18-24
+633,2025-10-08,US,Organic Search,18-24
+634,2025-05-06,Canada,Paid Social,18-24
+635,2025-09-08,Australia,Referral,25-34
+636,2025-03-16,US,Organic Search,35-44
+637,2025-01-22,US,Paid Social,45+
+638,2025-04-02,Australia,Influencer,45+
+639,2025-05-05,UK,Paid Social,25-34
+640,2025-05-11,UK,App Store,35-44
+641,2025-02-11,UK,Paid Social,45+
+642,2025-11-01,Australia,Paid Social,35-44
+643,2025-03-09,UK,Referral,18-24
+644,2025-06-16,UK,Paid Social,35-44
+645,2025-03-03,US,App Store,18-24
+646,2025-09-28,Germany,App Store,35-44
+647,2025-07-18,Australia,Paid Social,18-24
+648,2025-09-09,Australia,Organic Search,25-34
+649,2025-03-12,US,Influencer,45+
+650,2025-07-18,US,Referral,45+
+651,2025-11-25,US,Referral,18-24
+652,2025-04-21,UK,Organic Search,45+
+653,2025-06-11,US,Organic Search,18-24
+654,2025-09-03,Australia,App Store,18-24
+655,2025-07-21,US,Influencer,45+
+656,2025-11-25,US,Paid Social,25-34
+657,2025-06-17,US,Paid Social,25-34
+658,2025-09-09,US,Organic Search,25-34
+659,2025-08-03,US,Organic Search,25-34
+660,2025-05-14,US,App Store,18-24
+661,2025-01-18,Germany,Influencer,35-44
+662,2025-10-24,Australia,Referral,25-34
+663,2025-04-25,UK,Paid Social,25-34
+664,2025-04-19,UK,Organic Search,18-24
+665,2025-04-21,US,Influencer,25-34
+666,2025-07-11,US,Paid Social,18-24
+667,2025-01-13,Germany,Organic Search,25-34
+668,2025-10-15,Germany,App Store,35-44
+669,2025-10-23,Australia,Referral,18-24
+670,2025-11-15,UK,Influencer,25-34
+671,2025-11-20,UK,Influencer,18-24
+672,2025-02-03,US,Referral,45+
+673,2025-01-15,US,Organic Search,45+
+674,2025-06-23,UK,Referral,35-44
+675,2025-01-27,US,Organic Search,45+
+676,2025-11-12,UK,Paid Social,25-34
+677,2025-11-25,UK,Organic Search,35-44
+678,2025-06-03,UK,Referral,18-24
+679,2025-11-20,US,Influencer,25-34
+680,2025-11-04,US,Referral,45+
+681,2025-06-01,UK,Referral,25-34
+682,2025-04-11,US,Paid Social,18-24
+683,2025-04-28,US,App Store,25-34
+684,2025-05-12,US,Organic Search,18-24
+685,2025-07-26,US,Influencer,25-34
+686,2025-08-17,US,Referral,25-34
+687,2025-01-10,US,Referral,18-24
+688,2025-04-08,UK,App Store,25-34
+689,2025-07-16,US,App Store,45+
+690,2025-06-03,US,Organic Search,18-24
+691,2025-08-24,US,App Store,25-34
+692,2025-02-28,Germany,App Store,35-44
+693,2025-10-06,UK,Paid Social,45+
+694,2025-06-29,US,Paid Social,18-24
+695,2025-10-09,Germany,Influencer,18-24
+696,2025-04-25,Germany,App Store,35-44
+697,2025-01-31,US,Paid Social,35-44
+698,2025-01-29,US,Organic Search,45+
+699,2025-05-09,UK,Organic Search,25-34
+700,2025-07-11,US,Organic Search,35-44
+701,2025-09-06,Canada,App Store,25-34
+702,2025-09-29,Canada,Referral,18-24
+703,2025-11-17,US,Paid Social,25-34
+704,2025-03-16,UK,App Store,18-24
+705,2025-08-23,Canada,App Store,35-44
+706,2025-08-14,US,App Store,18-24
+707,2025-08-06,US,App Store,35-44
+708,2025-10-31,US,App Store,35-44
+709,2025-05-01,Germany,Paid Social,25-34
+710,2025-09-15,Australia,Organic Search,35-44
+711,2025-04-09,Australia,App Store,18-24
+712,2025-07-02,UK,Organic Search,35-44
+713,2025-04-21,US,Influencer,35-44
+714,2025-09-14,US,Paid Social,45+
+715,2025-08-21,UK,Influencer,18-24
+716,2025-06-04,US,Influencer,18-24
+717,2025-05-19,US,Paid Social,35-44
+718,2025-06-27,US,App Store,35-44
+719,2025-04-16,US,Organic Search,25-34
+720,2025-03-06,US,Influencer,35-44
+721,2025-05-08,US,App Store,45+
+722,2025-01-05,US,Paid Social,35-44
+723,2025-04-26,US,App Store,45+
+724,2025-11-17,Germany,Influencer,25-34
+725,2025-08-14,US,Paid Social,45+
+726,2025-07-24,US,App Store,45+
+727,2025-02-15,UK,Paid Social,18-24
+728,2025-10-10,Canada,Organic Search,18-24
+729,2025-06-07,UK,App Store,18-24
+730,2025-03-15,UK,Influencer,45+
+731,2025-08-22,US,Organic Search,35-44
+732,2025-08-25,Canada,Organic Search,45+
+733,2025-03-08,US,Referral,18-24
+734,2025-02-04,Australia,Organic Search,25-34
+735,2025-03-10,UK,Organic Search,18-24
+736,2025-02-26,US,App Store,25-34
+737,2025-10-07,US,App Store,25-34
+738,2025-01-01,Canada,Paid Social,45+
+739,2025-08-31,UK,Organic Search,25-34
+740,2025-10-23,US,Organic Search,18-24
+741,2025-06-29,US,Paid Social,25-34
+742,2025-05-30,Australia,Influencer,25-34
+743,2025-04-03,US,Referral,25-34
+744,2025-09-16,Germany,App Store,18-24
+745,2025-11-21,US,Organic Search,35-44
+746,2025-10-05,US,App Store,25-34
+747,2025-07-01,UK,Influencer,18-24
+748,2025-02-06,Germany,Organic Search,25-34
+749,2025-11-03,US,Referral,45+
+750,2025-11-26,Canada,App Store,35-44
+751,2025-03-01,Germany,Paid Social,18-24
+752,2025-07-22,US,Paid Social,25-34
+753,2025-04-08,UK,Influencer,35-44
+754,2025-01-18,US,Referral,25-34
+755,2025-05-21,US,App Store,45+
+756,2025-04-17,Australia,Paid Social,25-34
+757,2025-04-21,UK,App Store,25-34
+758,2025-02-08,Canada,Paid Social,25-34
+759,2025-07-30,UK,App Store,18-24
+760,2025-01-13,US,Referral,35-44
+761,2025-07-23,Australia,Organic Search,25-34
+762,2025-06-28,US,Referral,45+
+763,2025-11-27,US,Paid Social,18-24
+764,2025-09-05,US,Paid Social,45+
+765,2025-09-23,Canada,Paid Social,35-44
+766,2025-04-09,US,Influencer,45+
+767,2025-02-07,US,Paid Social,35-44
+768,2025-02-01,US,Referral,25-34
+769,2025-06-14,US,Paid Social,35-44
+770,2025-04-05,UK,Influencer,18-24
+771,2025-06-15,US,Organic Search,25-34
+772,2025-06-28,UK,App Store,25-34
+773,2025-04-07,Germany,Paid Social,25-34
+774,2025-10-01,UK,Organic Search,25-34
+775,2025-07-21,UK,Influencer,35-44
+776,2025-04-30,UK,Influencer,45+
+777,2025-10-07,Germany,Influencer,25-34
+778,2025-07-14,US,Influencer,45+
+779,2025-07-12,US,App Store,18-24
+780,2025-05-09,US,Organic Search,18-24
+781,2025-10-03,Canada,Referral,25-34
+782,2025-07-20,US,App Store,25-34
+783,2025-03-09,Australia,Referral,45+
+784,2025-07-31,Canada,Referral,25-34
+785,2025-06-11,UK,Paid Social,35-44
+786,2025-04-15,US,Paid Social,18-24
+787,2025-02-18,US,App Store,45+
+788,2025-05-12,US,Organic Search,18-24
+789,2025-01-02,US,Paid Social,35-44
+790,2025-05-10,Canada,Organic Search,35-44
+791,2025-06-23,US,Referral,18-24
+792,2025-09-12,Australia,Influencer,25-34
+793,2025-09-26,UK,Influencer,25-34
+794,2025-10-30,US,App Store,25-34
+795,2025-03-31,US,Paid Social,25-34
+796,2025-05-05,Germany,Paid Social,35-44
+797,2025-11-12,UK,Influencer,25-34
+798,2025-03-06,US,App Store,25-34
+799,2025-08-18,US,Organic Search,25-34
+800,2025-01-09,Australia,Referral,25-34
+801,2025-03-20,Germany,Paid Social,35-44
+802,2025-09-14,UK,App Store,35-44
+803,2025-07-16,UK,Paid Social,18-24
+804,2025-10-06,Germany,Organic Search,18-24
+805,2025-10-20,Canada,Organic Search,25-34
+806,2025-05-23,US,Referral,25-34
+807,2025-10-26,US,Influencer,18-24
+808,2025-07-31,Australia,App Store,25-34
+809,2025-02-22,UK,Paid Social,25-34
+810,2025-04-27,US,Paid Social,35-44
+811,2025-08-21,Germany,App Store,18-24
+812,2025-11-15,UK,Referral,25-34
+813,2025-02-17,US,Paid Social,35-44
+814,2025-07-06,UK,Influencer,25-34
+815,2025-10-30,US,Paid Social,45+
+816,2025-10-14,UK,App Store,25-34
+817,2025-10-05,Canada,Paid Social,45+
+818,2025-10-28,UK,Organic Search,18-24
+819,2025-11-05,Germany,Referral,18-24
+820,2025-09-27,UK,App Store,25-34
+821,2025-03-12,Australia,Organic Search,18-24
+822,2025-02-19,Australia,Influencer,35-44
+823,2025-10-11,Germany,Referral,18-24
+824,2025-05-04,UK,Referral,35-44
+825,2025-01-22,US,Organic Search,25-34
+826,2025-03-11,US,Paid Social,35-44
+827,2025-04-23,US,Paid Social,18-24
+828,2025-02-27,US,Paid Social,45+
+829,2025-10-23,Germany,Organic Search,35-44
+830,2025-03-06,US,Paid Social,18-24
+831,2025-05-18,US,Organic Search,45+
+832,2025-02-19,UK,Organic Search,35-44
+833,2025-07-16,Australia,Organic Search,18-24
+834,2025-08-03,Germany,Referral,35-44
+835,2025-06-15,US,Paid Social,45+
+836,2025-05-01,US,Organic Search,35-44
+837,2025-08-13,Canada,Organic Search,25-34
+838,2025-02-10,US,Paid Social,45+
+839,2025-11-09,US,Paid Social,18-24
+840,2025-04-04,US,Organic Search,25-34
+841,2025-05-28,US,Organic Search,18-24
+842,2025-11-15,Germany,Influencer,18-24
+843,2025-05-22,UK,Organic Search,18-24
+844,2025-09-11,Canada,Organic Search,35-44
+845,2025-02-10,US,Paid Social,25-34
+846,2025-08-23,Germany,Referral,25-34
+847,2025-07-20,US,Referral,45+
+848,2025-04-29,US,Referral,18-24
+849,2025-11-23,US,App Store,18-24
+850,2025-04-25,US,Influencer,25-34
+851,2025-06-18,US,App Store,18-24
+852,2025-05-21,UK,Referral,25-34
+853,2025-11-17,US,App Store,18-24
+854,2025-03-30,UK,Organic Search,35-44
+855,2025-09-29,US,App Store,25-34
+856,2025-05-30,Canada,App Store,25-34
+857,2025-03-13,Canada,App Store,25-34
+858,2025-03-11,UK,Paid Social,25-34
+859,2025-08-01,Canada,Influencer,35-44
+860,2025-06-13,US,App Store,25-34
+861,2025-04-15,US,Paid Social,18-24
+862,2025-04-18,UK,Organic Search,18-24
+863,2025-06-23,US,Paid Social,45+
+864,2025-06-19,Germany,Influencer,45+
+865,2025-04-25,US,App Store,25-34
+866,2025-02-13,US,App Store,18-24
+867,2025-03-28,Germany,App Store,25-34
+868,2025-03-21,US,Organic Search,25-34
+869,2025-03-22,US,Referral,25-34
+870,2025-10-16,US,Referral,18-24
+871,2025-10-26,Germany,App Store,18-24
+872,2025-08-19,US,Organic Search,45+
+873,2025-11-14,US,Paid Social,25-34
+874,2025-11-19,Canada,Paid Social,18-24
+875,2025-11-11,US,Influencer,18-24
+876,2025-05-19,UK,Influencer,18-24
+877,2025-01-29,US,Referral,25-34
+878,2025-02-04,US,App Store,25-34
+879,2025-03-14,UK,App Store,35-44
+880,2025-10-22,Canada,Paid Social,35-44
+881,2025-10-08,US,Paid Social,18-24
+882,2025-08-26,UK,Paid Social,18-24
+883,2025-04-04,US,Referral,18-24
+884,2025-03-06,UK,Organic Search,25-34
+885,2025-10-26,UK,Referral,35-44
+886,2025-11-08,US,App Store,45+
+887,2025-02-10,US,Organic Search,35-44
+888,2025-11-09,UK,Paid Social,25-34
+889,2025-06-20,US,App Store,25-34
+890,2025-04-14,Australia,Referral,18-24
+891,2025-10-03,Germany,Paid Social,25-34
+892,2025-01-16,US,Paid Social,25-34
+893,2025-02-18,Australia,Organic Search,25-34
+894,2025-11-03,US,Paid Social,18-24
+895,2025-09-22,Canada,Influencer,35-44
+896,2025-06-22,US,Organic Search,45+
+897,2025-09-10,US,Paid Social,18-24
+898,2025-10-30,Canada,Organic Search,25-34
+899,2025-10-05,Australia,Influencer,35-44
+900,2025-06-26,US,App Store,25-34
+901,2025-01-01,UK,Paid Social,25-34
+902,2025-11-08,Australia,Referral,45+
+903,2025-05-07,US,Referral,18-24
+904,2025-04-26,US,App Store,25-34
+905,2025-09-27,US,Influencer,45+
+906,2025-06-27,UK,Organic Search,25-34
+907,2025-11-27,UK,Referral,25-34
+908,2025-05-05,Canada,Referral,35-44
+909,2025-02-17,US,Influencer,25-34
+910,2025-01-06,Canada,Organic Search,35-44
+911,2025-01-14,US,App Store,35-44
+912,2025-10-03,US,App Store,25-34
+913,2025-06-20,US,Influencer,45+
+914,2025-02-15,US,Referral,25-34
+915,2025-06-13,US,Paid Social,35-44
+916,2025-04-23,Australia,Referral,45+
+917,2025-06-01,US,Paid Social,45+
+918,2025-01-20,Germany,Influencer,18-24
+919,2025-07-01,Australia,App Store,25-34
+920,2025-01-15,Germany,App Store,35-44
+921,2025-11-19,Australia,Referral,25-34
+922,2025-11-11,UK,Organic Search,25-34
+923,2025-04-14,US,Referral,25-34
+924,2025-04-22,US,Paid Social,18-24
+925,2025-06-27,UK,App Store,25-34
+926,2025-04-04,Canada,Influencer,35-44
+927,2025-11-01,Australia,Paid Social,25-34
+928,2025-08-14,US,Paid Social,18-24
+929,2025-08-11,UK,Organic Search,35-44
+930,2025-09-10,UK,App Store,18-24
+931,2025-08-04,US,App Store,18-24
+932,2025-08-18,Australia,Influencer,35-44
+933,2025-11-13,US,Referral,18-24
+934,2025-10-04,UK,Influencer,25-34
+935,2025-11-06,US,App Store,25-34
+936,2025-10-20,Australia,Influencer,45+
+937,2025-04-20,Canada,Organic Search,45+
+938,2025-09-17,Germany,Organic Search,35-44
+939,2025-05-29,UK,Influencer,45+
+940,2025-11-27,US,Paid Social,35-44
+941,2025-04-06,Australia,Organic Search,25-34
+942,2025-06-03,Canada,App Store,18-24
+943,2025-11-07,US,Referral,35-44
+944,2025-03-30,Canada,Organic Search,25-34
+945,2025-09-19,Australia,Organic Search,25-34
+946,2025-05-19,UK,Organic Search,35-44
+947,2025-02-22,Germany,App Store,35-44
+948,2025-03-31,Germany,App Store,18-24
+949,2025-04-25,Canada,Referral,35-44
+950,2025-05-21,UK,Paid Social,18-24
+951,2025-08-15,US,App Store,25-34
+952,2025-04-10,UK,Paid Social,25-34
+953,2025-11-11,US,Paid Social,18-24
+954,2025-05-15,US,Referral,25-34
+955,2025-09-16,Germany,Organic Search,35-44
+956,2025-10-20,UK,Organic Search,35-44
+957,2025-04-11,Australia,Paid Social,18-24
+958,2025-09-17,US,Paid Social,18-24
+959,2025-09-25,UK,Paid Social,45+
+960,2025-05-27,US,Influencer,35-44
+961,2025-04-10,US,Paid Social,35-44
+962,2025-05-24,UK,Referral,25-34
+963,2025-05-03,UK,Paid Social,35-44
+964,2025-11-27,Australia,Paid Social,45+
+965,2025-03-16,US,App Store,45+
+966,2025-01-16,Australia,Organic Search,25-34
+967,2025-11-04,UK,App Store,25-34
+968,2025-08-15,US,Paid Social,25-34
+969,2025-07-21,Canada,Influencer,25-34
+970,2025-10-17,US,App Store,45+
+971,2025-09-03,US,Organic Search,45+
+972,2025-07-29,UK,App Store,35-44
+973,2025-03-24,US,Organic Search,25-34
+974,2025-09-13,Germany,Influencer,45+
+975,2025-08-13,US,Influencer,25-34
+976,2025-01-23,US,Organic Search,25-34
+977,2025-09-03,US,Referral,25-34
+978,2025-11-22,US,Paid Social,25-34
+979,2025-06-15,Canada,Referral,25-34
+980,2025-09-10,US,Referral,18-24
+981,2025-08-10,US,Influencer,35-44
+982,2025-04-11,US,Referral,25-34
+983,2025-09-13,US,Influencer,18-24
+984,2025-07-17,UK,Paid Social,25-34
+985,2025-04-24,UK,App Store,18-24
+986,2025-05-22,Canada,Referral,18-24
+987,2025-11-10,Australia,Referral,35-44
+988,2025-10-07,Australia,Organic Search,35-44
+989,2025-11-03,US,App Store,18-24
+990,2025-04-08,Australia,Influencer,35-44
+991,2025-03-24,UK,Organic Search,45+
+992,2025-04-09,Australia,Paid Social,35-44
+993,2025-09-15,US,Paid Social,18-24
+994,2025-01-06,Germany,Paid Social,25-34
+995,2025-04-16,UK,Paid Social,25-34
+996,2025-10-01,US,Referral,45+
+997,2025-11-12,US,App Store,25-34
+998,2025-05-28,US,App Store,25-34
+999,2025-03-19,Canada,Paid Social,45+
+1000,2025-09-02,Canada,Influencer,35-44
+1001,2025-09-10,US,App Store,18-24
+1002,2025-08-09,US,Paid Social,45+
+1003,2025-10-23,US,App Store,25-34
+1004,2025-09-25,US,Referral,45+
+1005,2025-01-09,US,Organic Search,18-24
+1006,2025-03-04,UK,Referral,45+
+1007,2025-01-15,Australia,Referral,35-44
+1008,2025-06-16,US,Organic Search,25-34
+1009,2025-01-05,US,Referral,35-44
+1010,2025-03-09,US,Organic Search,18-24
+1011,2025-05-07,UK,Organic Search,25-34
+1012,2025-05-05,Australia,App Store,35-44
+1013,2025-06-30,Australia,Influencer,45+
+1014,2025-07-28,Germany,App Store,25-34
+1015,2025-09-29,US,Influencer,25-34
+1016,2025-09-29,Australia,Referral,18-24
+1017,2025-05-28,Australia,Referral,35-44
+1018,2025-07-25,Germany,Referral,25-34
+1019,2025-07-31,US,Influencer,25-34
+1020,2025-02-23,US,App Store,35-44
+1021,2025-07-29,UK,App Store,25-34
+1022,2025-07-16,US,Referral,18-24
+1023,2025-02-14,Australia,Paid Social,45+
+1024,2025-09-08,UK,App Store,25-34
+1025,2025-03-20,Canada,Paid Social,35-44
+1026,2025-11-24,UK,Referral,18-24
+1027,2025-07-25,UK,Paid Social,35-44
+1028,2025-09-16,UK,Paid Social,25-34
+1029,2025-06-30,UK,Organic Search,45+
+1030,2025-11-04,US,App Store,25-34
+1031,2025-11-03,Australia,Paid Social,45+
+1032,2025-02-07,Germany,Referral,18-24
+1033,2025-10-28,US,Paid Social,18-24
+1034,2025-05-02,US,Organic Search,25-34
+1035,2025-10-03,US,Organic Search,35-44
+1036,2025-06-25,US,Influencer,18-24
+1037,2025-05-20,UK,Paid Social,25-34
+1038,2025-09-09,Canada,Referral,25-34
+1039,2025-03-25,UK,Paid Social,35-44
+1040,2025-08-24,UK,Influencer,45+
+1041,2025-07-15,US,App Store,35-44
+1042,2025-07-27,Canada,Paid Social,25-34
+1043,2025-08-23,US,Paid Social,45+
+1044,2025-09-26,UK,App Store,25-34
+1045,2025-07-29,Canada,Referral,25-34
+1046,2025-02-08,UK,App Store,25-34
+1047,2025-08-30,UK,App Store,18-24
+1048,2025-08-04,US,Organic Search,18-24
+1049,2025-07-12,Australia,Paid Social,25-34
+1050,2025-09-10,US,Organic Search,45+
+1051,2025-03-31,Australia,Organic Search,35-44
+1052,2025-06-13,US,Referral,45+
+1053,2025-06-21,US,Organic Search,18-24
+1054,2025-01-14,UK,Organic Search,35-44
+1055,2025-07-12,UK,App Store,45+
+1056,2025-01-15,Australia,Organic Search,18-24
+1057,2025-09-01,Germany,Organic Search,25-34
+1058,2025-05-21,US,Paid Social,18-24
+1059,2025-02-25,US,Referral,25-34
+1060,2025-03-29,US,Organic Search,25-34
+1061,2025-05-24,Germany,Influencer,18-24
+1062,2025-09-24,UK,App Store,35-44
+1063,2025-09-28,Germany,Organic Search,35-44
+1064,2025-07-24,US,Referral,25-34
+1065,2025-04-02,US,Paid Social,45+
+1066,2025-07-22,Australia,Organic Search,18-24
+1067,2025-04-15,UK,Paid Social,25-34
+1068,2025-06-21,US,Referral,35-44
+1069,2025-08-27,US,App Store,25-34
+1070,2025-07-24,US,Referral,45+
+1071,2025-01-18,Canada,Organic Search,25-34
+1072,2025-05-26,Canada,Paid Social,18-24
+1073,2025-01-30,Germany,Influencer,25-34
+1074,2025-05-20,US,Organic Search,45+
+1075,2025-05-26,US,Paid Social,25-34
+1076,2025-07-20,US,Organic Search,25-34
+1077,2025-05-25,Germany,Influencer,35-44
+1078,2025-03-19,US,Influencer,25-34
+1079,2025-09-11,US,Paid Social,45+
+1080,2025-04-07,UK,App Store,35-44
+1081,2025-11-16,UK,App Store,18-24
+1082,2025-06-23,Germany,Paid Social,18-24
+1083,2025-08-09,Australia,App Store,25-34
+1084,2025-06-03,US,Paid Social,25-34
+1085,2025-02-21,US,Influencer,18-24
+1086,2025-05-02,Canada,Referral,45+
+1087,2025-03-02,Australia,Organic Search,18-24
+1088,2025-06-02,Australia,Influencer,25-34
+1089,2025-07-09,US,Paid Social,25-34
+1090,2025-10-31,Canada,Influencer,45+
+1091,2025-02-26,UK,App Store,18-24
+1092,2025-01-31,UK,Organic Search,18-24
+1093,2025-06-02,Australia,Organic Search,18-24
+1094,2025-11-12,UK,Organic Search,35-44
+1095,2025-01-14,US,Paid Social,35-44
+1096,2025-08-05,US,Organic Search,45+
+1097,2025-03-31,US,Paid Social,35-44
+1098,2025-10-31,UK,Referral,25-34
+1099,2025-10-06,US,App Store,25-34
+1100,2025-09-21,Canada,Referral,18-24
+1101,2025-05-09,Canada,Paid Social,35-44
+1102,2025-01-06,Canada,Paid Social,45+
+1103,2025-02-22,US,Organic Search,25-34
+1104,2025-08-27,Australia,App Store,18-24
+1105,2025-11-18,Germany,Influencer,25-34
+1106,2025-10-20,Germany,App Store,18-24
+1107,2025-04-27,UK,App Store,18-24
+1108,2025-07-14,Germany,Organic Search,25-34
+1109,2025-07-16,Canada,Organic Search,18-24
+1110,2025-10-02,US,Paid Social,18-24
+1111,2025-01-11,US,Paid Social,25-34
+1112,2025-05-26,Canada,App Store,18-24
+1113,2025-05-26,UK,Organic Search,18-24
+1114,2025-08-03,Canada,Referral,18-24
+1115,2025-07-18,Germany,Paid Social,18-24
+1116,2025-04-17,UK,Organic Search,45+
+1117,2025-11-03,Germany,Organic Search,25-34
+1118,2025-09-27,Canada,Referral,18-24
+1119,2025-04-12,Canada,Paid Social,18-24
+1120,2025-06-20,Germany,Influencer,18-24
+1121,2025-04-06,UK,Paid Social,35-44
+1122,2025-07-06,Australia,Paid Social,18-24
+1123,2025-04-14,US,Paid Social,25-34
+1124,2025-11-22,US,Organic Search,25-34
+1125,2025-05-30,US,Paid Social,35-44
+1126,2025-02-02,UK,App Store,25-34
+1127,2025-10-30,Canada,App Store,18-24
+1128,2025-04-04,Australia,Organic Search,25-34
+1129,2025-06-13,US,Referral,45+
+1130,2025-02-22,Canada,Paid Social,18-24
+1131,2025-01-02,Australia,Influencer,18-24
+1132,2025-11-25,Germany,Influencer,35-44
+1133,2025-04-04,US,App Store,25-34
+1134,2025-04-24,US,Referral,45+
+1135,2025-06-05,US,App Store,18-24
+1136,2025-08-20,US,App Store,25-34
+1137,2025-07-18,UK,Influencer,45+
+1138,2025-03-06,US,Referral,18-24
+1139,2025-03-22,Germany,Influencer,25-34
+1140,2025-11-18,UK,Paid Social,25-34
+1141,2025-07-23,UK,Organic Search,25-34
+1142,2025-06-06,US,Paid Social,45+
+1143,2025-09-30,Australia,App Store,18-24
+1144,2025-06-02,US,Organic Search,18-24
+1145,2025-06-29,Germany,Organic Search,25-34
+1146,2025-08-19,US,Referral,18-24
+1147,2025-04-24,US,App Store,45+
+1148,2025-05-07,Australia,Organic Search,35-44
+1149,2025-11-26,US,App Store,35-44
+1150,2025-10-01,US,App Store,18-24
+1151,2025-06-23,UK,App Store,25-34
+1152,2025-05-02,US,Paid Social,18-24
+1153,2025-04-30,UK,App Store,18-24
+1154,2025-05-30,US,Influencer,25-34
+1155,2025-10-06,US,App Store,25-34
+1156,2025-08-03,Canada,Paid Social,25-34
+1157,2025-04-01,Australia,Paid Social,18-24
+1158,2025-11-05,US,Paid Social,25-34
+1159,2025-09-27,UK,Influencer,25-34
+1160,2025-04-01,Canada,Referral,25-34
+1161,2025-10-05,US,App Store,18-24
+1162,2025-11-06,Germany,Organic Search,18-24
+1163,2025-07-10,UK,Organic Search,25-34
+1164,2025-07-09,US,Influencer,25-34
+1165,2025-07-16,UK,App Store,25-34
+1166,2025-10-04,UK,Paid Social,18-24
+1167,2025-11-26,US,Paid Social,25-34
+1168,2025-08-19,Germany,Influencer,35-44
+1169,2025-10-23,US,Paid Social,45+
+1170,2025-07-29,Canada,Paid Social,18-24
+1171,2025-06-09,US,Paid Social,25-34
+1172,2025-05-16,UK,Paid Social,18-24
+1173,2025-06-02,Germany,Referral,45+
+1174,2025-01-09,US,Paid Social,25-34
+1175,2025-01-20,US,Influencer,25-34
+1176,2025-08-24,US,App Store,25-34
+1177,2025-04-14,US,Paid Social,18-24
+1178,2025-02-16,UK,Organic Search,25-34
+1179,2025-08-18,US,Organic Search,25-34
+1180,2025-02-19,UK,App Store,35-44
+1181,2025-07-31,Australia,Paid Social,25-34
+1182,2025-04-02,UK,Influencer,45+
+1183,2025-10-06,US,Influencer,25-34
+1184,2025-11-15,US,Paid Social,35-44
+1185,2025-11-08,UK,Referral,45+
+1186,2025-02-18,Australia,Paid Social,18-24
+1187,2025-08-17,US,Influencer,18-24
+1188,2025-07-11,US,Referral,45+
+1189,2025-10-02,US,Organic Search,18-24
+1190,2025-02-25,Canada,Paid Social,18-24
+1191,2025-11-01,US,Influencer,25-34
+1192,2025-10-17,Canada,Referral,45+
+1193,2025-08-19,Australia,Referral,18-24
+1194,2025-03-26,US,Organic Search,25-34
+1195,2025-04-23,UK,Organic Search,45+
+1196,2025-02-03,US,Organic Search,18-24
+1197,2025-07-11,US,Organic Search,45+
+1198,2025-01-12,US,App Store,25-34
+1199,2025-03-06,Australia,Organic Search,35-44
+1200,2025-05-16,Australia,Influencer,45+
+1201,2025-11-20,Australia,Referral,25-34
+1202,2025-01-18,US,Referral,35-44
+1203,2025-02-19,UK,Referral,25-34
+1204,2025-06-25,US,Referral,18-24
+1205,2025-04-17,Australia,Influencer,18-24
+1206,2025-07-27,UK,Organic Search,45+
+1207,2025-08-21,Germany,App Store,35-44
+1208,2025-04-30,US,Organic Search,45+
+1209,2025-08-26,US,Paid Social,45+
+1210,2025-09-30,Australia,Paid Social,35-44
+1211,2025-09-25,Germany,Paid Social,18-24
+1212,2025-03-20,Australia,Organic Search,18-24
+1213,2025-09-03,US,Organic Search,25-34
+1214,2025-05-10,US,Organic Search,18-24
+1215,2025-03-12,Canada,Paid Social,45+
+1216,2025-09-27,US,Organic Search,25-34
+1217,2025-05-22,UK,Referral,25-34
+1218,2025-08-15,UK,App Store,18-24
+1219,2025-07-03,US,Organic Search,25-34
+1220,2025-01-11,US,Organic Search,25-34
+1221,2025-02-24,Australia,Paid Social,25-34
+1222,2025-04-05,US,Paid Social,25-34
+1223,2025-05-07,Germany,Organic Search,25-34
+1224,2025-03-16,UK,Paid Social,18-24
+1225,2025-06-19,US,Influencer,35-44
+1226,2025-08-05,UK,Influencer,18-24
+1227,2025-06-01,US,Organic Search,18-24
+1228,2025-08-04,Germany,Organic Search,35-44
+1229,2025-10-23,US,Paid Social,25-34
+1230,2025-01-25,US,Influencer,18-24
+1231,2025-02-14,US,Organic Search,25-34
+1232,2025-02-11,Canada,Paid Social,25-34
+1233,2025-07-11,Germany,Organic Search,35-44
+1234,2025-09-01,US,Influencer,18-24
+1235,2025-04-23,US,Influencer,18-24
+1236,2025-11-02,Australia,Paid Social,18-24
+1237,2025-09-21,Germany,Organic Search,35-44
+1238,2025-07-04,Germany,App Store,18-24
+1239,2025-10-24,Germany,App Store,25-34
+1240,2025-09-20,US,Organic Search,25-34
+1241,2025-08-12,US,Referral,25-34
+1242,2025-09-12,Germany,Referral,35-44
+1243,2025-09-04,Germany,Paid Social,18-24
+1244,2025-02-12,US,Referral,18-24
+1245,2025-11-01,Canada,Influencer,25-34
+1246,2025-09-08,US,App Store,25-34
+1247,2025-09-13,Germany,Referral,45+
+1248,2025-09-28,Germany,Referral,35-44
+1249,2025-09-20,Australia,Referral,25-34
+1250,2025-06-01,US,Paid Social,45+
+1251,2025-11-09,UK,Influencer,25-34
+1252,2025-01-19,US,Organic Search,18-24
+1253,2025-01-11,UK,Organic Search,25-34
+1254,2025-08-21,US,Organic Search,18-24
+1255,2025-04-21,US,Organic Search,25-34
+1256,2025-06-13,Canada,App Store,18-24
+1257,2025-01-10,Germany,Paid Social,35-44
+1258,2025-04-16,US,Influencer,18-24
+1259,2025-05-22,US,App Store,25-34
+1260,2025-09-04,Canada,App Store,45+
+1261,2025-08-23,US,Paid Social,35-44
+1262,2025-03-30,US,Organic Search,45+
+1263,2025-01-19,US,App Store,25-34
+1264,2025-04-27,US,Paid Social,18-24
+1265,2025-11-13,Germany,Referral,18-24
+1266,2025-10-30,US,Organic Search,18-24
+1267,2025-02-13,UK,Influencer,18-24
+1268,2025-05-14,Australia,Organic Search,18-24
+1269,2025-03-06,UK,Organic Search,35-44
+1270,2025-09-07,US,Paid Social,35-44
+1271,2025-11-24,Canada,Organic Search,35-44
+1272,2025-03-03,Canada,App Store,18-24
+1273,2025-04-21,US,Organic Search,45+
+1274,2025-09-06,Canada,Organic Search,45+
+1275,2025-04-25,US,Paid Social,18-24
+1276,2025-09-26,US,Referral,35-44
+1277,2025-03-03,Canada,Referral,35-44
+1278,2025-04-28,US,Organic Search,18-24
+1279,2025-10-11,Canada,Influencer,45+
+1280,2025-04-11,Australia,App Store,25-34
+1281,2025-03-14,US,Organic Search,25-34
+1282,2025-05-04,UK,Organic Search,35-44
+1283,2025-04-30,US,Organic Search,18-24
+1284,2025-09-02,US,App Store,45+
+1285,2025-01-17,US,App Store,35-44
+1286,2025-05-29,Australia,App Store,18-24
+1287,2025-02-14,Germany,Influencer,18-24
+1288,2025-11-02,Canada,Organic Search,18-24
+1289,2025-06-10,UK,Organic Search,45+
+1290,2025-02-09,UK,App Store,35-44
+1291,2025-04-04,US,App Store,18-24
+1292,2025-06-25,UK,Organic Search,25-34
+1293,2025-09-14,US,Organic Search,35-44
+1294,2025-08-18,Germany,Influencer,25-34
+1295,2025-01-02,UK,Paid Social,35-44
+1296,2025-05-21,UK,App Store,25-34
+1297,2025-04-22,Germany,Referral,45+
+1298,2025-04-28,US,Influencer,35-44
+1299,2025-02-20,US,Organic Search,35-44
+1300,2025-05-25,Canada,Influencer,25-34
+1301,2025-05-08,US,Paid Social,25-34
+1302,2025-09-10,Germany,Organic Search,18-24
+1303,2025-01-01,US,Paid Social,25-34
+1304,2025-11-20,US,Referral,18-24
+1305,2025-09-10,US,Influencer,25-34
+1306,2025-04-26,Australia,Organic Search,25-34
+1307,2025-04-15,US,Paid Social,35-44
+1308,2025-04-20,US,App Store,18-24
+1309,2025-03-18,Germany,Referral,45+
+1310,2025-06-06,US,Organic Search,25-34
+1311,2025-06-24,US,App Store,25-34
+1312,2025-04-14,UK,Referral,35-44
+1313,2025-02-09,Canada,Organic Search,18-24
+1314,2025-01-16,UK,Organic Search,25-34
+1315,2025-02-16,Germany,Paid Social,35-44
+1316,2025-07-05,US,Referral,45+
+1317,2025-10-21,UK,Paid Social,35-44
+1318,2025-10-06,UK,Paid Social,25-34
+1319,2025-11-20,Germany,App Store,18-24
+1320,2025-10-10,UK,App Store,18-24
+1321,2025-10-19,UK,Paid Social,35-44
+1322,2025-07-31,US,Influencer,18-24
+1323,2025-01-31,US,Paid Social,25-34
+1324,2025-06-07,US,Paid Social,25-34
+1325,2025-03-29,UK,Organic Search,45+
+1326,2025-08-13,UK,Paid Social,45+
+1327,2025-01-08,UK,Referral,25-34
+1328,2025-02-02,US,Organic Search,25-34
+1329,2025-05-04,US,Referral,25-34
+1330,2025-10-29,UK,App Store,25-34
+1331,2025-04-28,Germany,App Store,35-44
+1332,2025-03-27,Canada,Organic Search,35-44
+1333,2025-01-03,Germany,Organic Search,25-34
+1334,2025-04-28,US,Influencer,45+
+1335,2025-03-22,US,Referral,35-44
+1336,2025-05-31,US,Referral,25-34
+1337,2025-02-03,UK,Paid Social,25-34
+1338,2025-09-05,US,Referral,35-44
+1339,2025-01-26,US,App Store,18-24
+1340,2025-04-27,US,Paid Social,18-24
+1341,2025-04-10,UK,Organic Search,18-24
+1342,2025-11-15,UK,Organic Search,18-24
+1343,2025-03-16,US,Organic Search,35-44
+1344,2025-09-01,UK,App Store,25-34
+1345,2025-10-04,US,Referral,45+
+1346,2025-06-08,US,App Store,25-34
+1347,2025-08-28,US,App Store,18-24
+1348,2025-09-28,Germany,Influencer,35-44
+1349,2025-10-03,Germany,Paid Social,25-34
+1350,2025-03-17,Canada,Organic Search,25-34
+1351,2025-10-05,UK,Paid Social,18-24
+1352,2025-04-28,US,Paid Social,35-44
+1353,2025-02-22,US,Referral,45+
+1354,2025-06-28,US,Paid Social,25-34
+1355,2025-01-15,US,App Store,45+
+1356,2025-11-07,US,Referral,18-24
+1357,2025-05-17,US,App Store,25-34
+1358,2025-06-09,Germany,Organic Search,25-34
+1359,2025-04-11,UK,Paid Social,25-34
+1360,2025-09-12,Australia,App Store,35-44
+1361,2025-10-30,US,Organic Search,25-34
+1362,2025-06-26,UK,Referral,18-24
+1363,2025-02-17,Australia,Paid Social,45+
+1364,2025-04-02,Australia,Paid Social,18-24
+1365,2025-11-15,US,Paid Social,25-34
+1366,2025-05-25,Germany,Organic Search,25-34
+1367,2025-05-15,Canada,Paid Social,18-24
+1368,2025-04-12,US,Organic Search,25-34
+1369,2025-03-24,US,Paid Social,25-34
+1370,2025-11-09,UK,Referral,45+
+1371,2025-03-03,Germany,App Store,18-24
+1372,2025-05-23,US,Organic Search,25-34
+1373,2025-07-24,US,Organic Search,18-24
+1374,2025-06-13,Australia,Influencer,18-24
+1375,2025-04-23,Germany,Paid Social,45+
+1376,2025-08-23,US,Influencer,25-34
+1377,2025-10-05,UK,Organic Search,45+
+1378,2025-07-22,US,App Store,35-44
+1379,2025-10-06,US,Paid Social,45+
+1380,2025-10-15,US,Influencer,45+
+1381,2025-07-03,Australia,App Store,18-24
+1382,2025-02-23,US,App Store,25-34
+1383,2025-11-13,US,Referral,45+
+1384,2025-08-10,Canada,Paid Social,18-24
+1385,2025-01-21,US,Organic Search,25-34
+1386,2025-04-24,UK,Paid Social,25-34
+1387,2025-03-17,Canada,Referral,35-44
+1388,2025-02-02,US,Referral,18-24
+1389,2025-11-05,Canada,Paid Social,35-44
+1390,2025-09-11,Australia,Organic Search,25-34
+1391,2025-08-25,US,Influencer,25-34
+1392,2025-09-05,Australia,Paid Social,25-34
+1393,2025-04-20,US,Organic Search,25-34
+1394,2025-09-18,US,App Store,25-34
+1395,2025-07-09,UK,Referral,45+
+1396,2025-06-13,US,Organic Search,35-44
+1397,2025-11-20,US,Paid Social,25-34
+1398,2025-07-20,US,Influencer,35-44
+1399,2025-06-18,US,Organic Search,35-44
+1400,2025-07-17,Australia,Influencer,18-24
+1401,2025-01-16,US,Paid Social,18-24
+1402,2025-03-02,Canada,Paid Social,25-34
+1403,2025-03-24,Australia,Paid Social,25-34
+1404,2025-07-22,US,Organic Search,25-34
+1405,2025-09-21,US,Paid Social,25-34
+1406,2025-09-07,Canada,Organic Search,18-24
+1407,2025-06-16,Canada,Paid Social,25-34
+1408,2025-05-13,Canada,App Store,18-24
+1409,2025-11-24,Australia,Referral,35-44
+1410,2025-08-17,US,Paid Social,25-34
+1411,2025-05-13,Germany,Paid Social,18-24
+1412,2025-03-25,Australia,Paid Social,35-44
+1413,2025-05-17,UK,Organic Search,35-44
+1414,2025-05-11,Germany,Paid Social,25-34
+1415,2025-01-18,US,App Store,25-34
+1416,2025-06-01,US,App Store,25-34
+1417,2025-03-04,UK,Organic Search,35-44
+1418,2025-03-07,Germany,Influencer,18-24
+1419,2025-08-25,UK,Referral,35-44
+1420,2025-07-27,UK,Referral,18-24
+1421,2025-08-17,Canada,App Store,25-34
+1422,2025-01-23,US,Paid Social,25-34
+1423,2025-03-14,US,Influencer,25-34
+1424,2025-04-15,US,App Store,18-24
+1425,2025-05-30,US,Influencer,25-34
+1426,2025-04-03,Germany,Organic Search,35-44
+1427,2025-01-04,Canada,Referral,35-44
+1428,2025-10-25,US,Organic Search,18-24
+1429,2025-08-30,Canada,Paid Social,45+
+1430,2025-07-05,Canada,Organic Search,25-34
+1431,2025-01-01,US,Influencer,25-34
+1432,2025-05-18,US,Paid Social,45+
+1433,2025-05-20,US,Referral,18-24
+1434,2025-02-05,UK,Paid Social,35-44
+1435,2025-06-22,US,App Store,45+
+1436,2025-09-07,UK,Organic Search,25-34
+1437,2025-02-04,Germany,Organic Search,18-24
+1438,2025-07-28,US,Paid Social,18-24
+1439,2025-01-28,US,Paid Social,35-44
+1440,2025-01-27,Germany,Organic Search,18-24
+1441,2025-04-07,US,App Store,45+
+1442,2025-11-20,US,Paid Social,18-24
+1443,2025-03-02,Germany,Paid Social,25-34
+1444,2025-05-18,US,App Store,35-44
+1445,2025-06-27,US,Organic Search,18-24
+1446,2025-01-20,Australia,Referral,45+
+1447,2025-08-05,Canada,Paid Social,25-34
+1448,2025-11-08,UK,Referral,25-34
+1449,2025-07-07,Canada,Referral,18-24
+1450,2025-01-10,Canada,Paid Social,18-24
+1451,2025-06-10,Germany,Paid Social,25-34
+1452,2025-10-14,Australia,Influencer,35-44
+1453,2025-02-24,Australia,App Store,25-34
+1454,2025-11-05,Australia,Referral,18-24
+1455,2025-02-25,US,App Store,45+
+1456,2025-09-05,Germany,App Store,18-24
+1457,2025-06-21,UK,Organic Search,25-34
+1458,2025-05-07,Germany,Paid Social,25-34
+1459,2025-08-06,US,Organic Search,25-34
+1460,2025-05-17,Germany,Referral,35-44
+1461,2025-02-27,US,Influencer,25-34
+1462,2025-05-01,Germany,Influencer,18-24
+1463,2025-02-27,US,Influencer,35-44
+1464,2025-07-27,Australia,Paid Social,18-24
+1465,2025-04-08,US,Influencer,45+
+1466,2025-10-11,US,Referral,25-34
+1467,2025-08-12,Australia,Referral,18-24
+1468,2025-05-11,Germany,Organic Search,35-44
+1469,2025-05-24,US,Paid Social,25-34
+1470,2025-07-18,UK,Organic Search,18-24
+1471,2025-07-03,Canada,Paid Social,18-24
+1472,2025-09-07,US,Referral,35-44
+1473,2025-04-24,US,Organic Search,18-24
+1474,2025-06-11,Australia,Paid Social,35-44
+1475,2025-03-10,Germany,Referral,18-24
+1476,2025-10-05,Germany,App Store,25-34
+1477,2025-02-20,Canada,Influencer,25-34
+1478,2025-05-18,US,Influencer,25-34
+1479,2025-06-27,US,Referral,35-44
+1480,2025-02-17,UK,Referral,25-34
+1481,2025-06-26,US,App Store,25-34
+1482,2025-07-12,Australia,Referral,35-44
+1483,2025-03-07,Germany,Paid Social,35-44
+1484,2025-10-20,Germany,App Store,25-34
+1485,2025-02-15,US,Paid Social,35-44
+1486,2025-09-20,UK,App Store,25-34
+1487,2025-09-02,US,Paid Social,35-44
+1488,2025-10-27,UK,Organic Search,18-24
+1489,2025-10-25,UK,Influencer,18-24
+1490,2025-09-23,US,App Store,35-44
+1491,2025-06-06,UK,Influencer,18-24
+1492,2025-02-18,UK,App Store,25-34
+1493,2025-04-10,US,App Store,18-24
+1494,2025-05-15,Australia,Paid Social,45+
+1495,2025-09-12,Canada,App Store,45+
+1496,2025-10-02,Germany,App Store,25-34
+1497,2025-05-21,US,Organic Search,45+
+1498,2025-03-03,Australia,Paid Social,18-24
+1499,2025-07-17,UK,Organic Search,45+
+1500,2025-08-29,US,Organic Search,18-24
+1501,2025-10-12,US,Paid Social,18-24
+1502,2025-05-31,Germany,Paid Social,35-44
+1503,2025-06-25,US,Influencer,18-24
+1504,2025-05-21,US,Organic Search,18-24
+1505,2025-02-27,US,Paid Social,25-34
+1506,2025-08-12,US,App Store,18-24
+1507,2025-07-25,US,Organic Search,18-24
+1508,2025-09-08,UK,App Store,25-34
+1509,2025-09-18,US,Influencer,18-24
+1510,2025-08-27,Germany,App Store,18-24
+1511,2025-10-08,US,Paid Social,25-34
+1512,2025-02-26,Germany,Referral,18-24
+1513,2025-03-03,Canada,Referral,25-34
+1514,2025-02-05,US,Referral,18-24
+1515,2025-07-24,Germany,Paid Social,18-24
+1516,2025-07-03,US,Organic Search,25-34
+1517,2025-08-06,UK,Referral,45+
+1518,2025-05-05,UK,Paid Social,35-44
+1519,2025-05-06,UK,Referral,35-44
+1520,2025-09-06,US,Referral,18-24
+1521,2025-11-08,US,App Store,25-34
+1522,2025-03-02,Canada,Organic Search,25-34
+1523,2025-03-19,US,Referral,25-34
+1524,2025-02-19,US,Influencer,18-24
+1525,2025-10-12,US,Paid Social,35-44
+1526,2025-07-11,Germany,Paid Social,25-34
+1527,2025-03-20,Australia,Organic Search,25-34
+1528,2025-06-24,US,Paid Social,18-24
+1529,2025-01-13,Germany,Influencer,25-34
+1530,2025-07-23,US,Referral,35-44
+1531,2025-08-28,Germany,Paid Social,18-24
+1532,2025-08-14,US,Paid Social,25-34
+1533,2025-05-06,Germany,Organic Search,18-24
+1534,2025-08-24,US,App Store,35-44
+1535,2025-01-05,UK,Paid Social,18-24
+1536,2025-04-08,US,Paid Social,25-34
+1537,2025-02-01,UK,App Store,25-34
+1538,2025-06-01,Germany,App Store,25-34
+1539,2025-01-21,UK,Organic Search,25-34
+1540,2025-10-23,Canada,App Store,18-24
+1541,2025-03-19,US,Paid Social,25-34
+1542,2025-08-15,Canada,Paid Social,45+
+1543,2025-11-20,US,Influencer,25-34
+1544,2025-09-19,Canada,Organic Search,35-44
+1545,2025-06-03,Germany,Organic Search,25-34
+1546,2025-08-19,US,Referral,25-34
+1547,2025-03-01,US,Influencer,25-34
+1548,2025-01-09,UK,Influencer,35-44
+1549,2025-07-12,Canada,Referral,25-34
+1550,2025-06-05,UK,Organic Search,18-24
+1551,2025-04-26,US,Referral,35-44
+1552,2025-05-06,US,Organic Search,45+
+1553,2025-06-02,Australia,Referral,25-34
+1554,2025-10-18,Australia,Organic Search,35-44
+1555,2025-01-20,Canada,Influencer,18-24
+1556,2025-05-01,UK,Organic Search,45+
+1557,2025-07-17,Australia,Paid Social,25-34
+1558,2025-07-02,UK,Referral,45+
+1559,2025-03-02,US,App Store,25-34
+1560,2025-03-10,Germany,Paid Social,35-44
+1561,2025-06-19,Germany,Influencer,35-44
+1562,2025-08-12,Germany,Organic Search,25-34
+1563,2025-05-20,US,Paid Social,45+
+1564,2025-06-27,US,App Store,35-44
+1565,2025-10-05,US,Referral,35-44
+1566,2025-03-13,US,Referral,25-34
+1567,2025-07-18,US,Paid Social,35-44
+1568,2025-05-15,US,Referral,18-24
+1569,2025-09-09,UK,Referral,45+
+1570,2025-05-13,Germany,Paid Social,25-34
+1571,2025-07-19,UK,Organic Search,45+
+1572,2025-10-11,US,Influencer,45+
+1573,2025-07-16,UK,Organic Search,18-24
+1574,2025-05-20,UK,Referral,35-44
+1575,2025-05-07,Germany,Referral,25-34
+1576,2025-08-26,UK,Influencer,25-34
+1577,2025-04-17,US,Organic Search,25-34
+1578,2025-10-22,Canada,Paid Social,35-44
+1579,2025-02-03,UK,Organic Search,25-34
+1580,2025-10-08,US,Referral,25-34
+1581,2025-06-11,Germany,App Store,18-24
+1582,2025-08-28,UK,Referral,18-24
+1583,2025-06-21,Canada,Referral,18-24
+1584,2025-09-10,US,App Store,35-44
+1585,2025-10-15,Australia,App Store,25-34
+1586,2025-08-13,UK,Organic Search,18-24
+1587,2025-01-04,US,Paid Social,35-44
+1588,2025-09-24,Australia,Organic Search,25-34
+1589,2025-04-29,US,Organic Search,18-24
+1590,2025-08-24,US,Paid Social,18-24
+1591,2025-04-29,Australia,Influencer,25-34
+1592,2025-03-03,US,Influencer,25-34
+1593,2025-01-11,US,App Store,25-34
+1594,2025-02-10,US,Referral,18-24
+1595,2025-11-13,US,Paid Social,45+
+1596,2025-05-12,US,App Store,25-34
+1597,2025-09-17,US,App Store,35-44
+1598,2025-03-07,US,App Store,45+
+1599,2025-06-18,Australia,App Store,25-34
+1600,2025-05-19,UK,Referral,25-34
+1601,2025-08-10,UK,Paid Social,35-44
+1602,2025-09-28,US,Influencer,45+
+1603,2025-08-19,UK,Paid Social,25-34
+1604,2025-07-07,Canada,Influencer,35-44
+1605,2025-03-21,US,Paid Social,35-44
+1606,2025-09-27,US,Organic Search,25-34
+1607,2025-11-13,US,App Store,25-34
+1608,2025-08-05,UK,Organic Search,35-44
+1609,2025-01-10,US,Referral,18-24
+1610,2025-03-24,Germany,Organic Search,18-24
+1611,2025-03-20,Germany,App Store,35-44
+1612,2025-06-07,Germany,App Store,18-24
+1613,2025-08-14,US,Paid Social,18-24
+1614,2025-02-11,US,Paid Social,25-34
+1615,2025-01-27,Germany,App Store,35-44
+1616,2025-10-03,Australia,Organic Search,25-34
+1617,2025-02-26,Canada,Influencer,18-24
+1618,2025-05-30,US,Referral,35-44
+1619,2025-03-20,US,Paid Social,25-34
+1620,2025-04-21,Canada,Paid Social,25-34
+1621,2025-08-02,US,Paid Social,45+
+1622,2025-03-11,US,Paid Social,35-44
+1623,2025-02-23,US,Paid Social,25-34
+1624,2025-01-14,UK,Organic Search,18-24
+1625,2025-05-02,US,Organic Search,25-34
+1626,2025-03-11,Canada,Organic Search,18-24
+1627,2025-09-04,US,Paid Social,25-34
+1628,2025-05-27,UK,Referral,35-44
+1629,2025-11-01,US,Referral,18-24
+1630,2025-05-28,UK,Influencer,25-34
+1631,2025-11-11,UK,App Store,35-44
+1632,2025-06-12,Germany,Organic Search,18-24
+1633,2025-01-14,UK,App Store,25-34
+1634,2025-10-22,UK,Organic Search,25-34
+1635,2025-07-13,Australia,Referral,35-44
+1636,2025-08-07,US,Organic Search,25-34
+1637,2025-05-12,US,App Store,35-44
+1638,2025-01-05,US,Referral,35-44
+1639,2025-03-14,US,Paid Social,25-34
+1640,2025-01-16,Germany,Paid Social,25-34
+1641,2025-09-25,Australia,App Store,45+
+1642,2025-09-08,Australia,Organic Search,35-44
+1643,2025-04-08,UK,Paid Social,35-44
+1644,2025-01-02,UK,Paid Social,25-34
+1645,2025-02-16,UK,Paid Social,25-34
+1646,2025-10-01,UK,Organic Search,25-34
+1647,2025-06-24,Canada,Referral,18-24
+1648,2025-03-23,US,Organic Search,45+
+1649,2025-05-23,US,Organic Search,35-44
+1650,2025-11-22,Canada,Organic Search,18-24
+1651,2025-04-22,US,App Store,18-24
+1652,2025-03-20,Germany,Paid Social,35-44
+1653,2025-08-31,US,App Store,35-44
+1654,2025-04-24,Germany,App Store,45+
+1655,2025-06-16,UK,Organic Search,25-34
+1656,2025-07-07,US,App Store,25-34
+1657,2025-08-30,US,App Store,18-24
+1658,2025-03-07,UK,App Store,25-34
+1659,2025-06-17,US,Paid Social,25-34
+1660,2025-05-22,UK,Paid Social,25-34
+1661,2025-11-21,Canada,Referral,18-24
+1662,2025-06-27,US,Paid Social,18-24
+1663,2025-05-23,US,Paid Social,45+
+1664,2025-08-08,Canada,Influencer,18-24
+1665,2025-09-03,UK,App Store,18-24
+1666,2025-01-06,US,App Store,18-24
+1667,2025-07-06,Germany,Organic Search,25-34
+1668,2025-06-27,US,Paid Social,25-34
+1669,2025-07-11,UK,Organic Search,35-44
+1670,2025-02-28,Australia,Paid Social,45+
+1671,2025-11-25,US,Organic Search,18-24
+1672,2025-05-14,Canada,Organic Search,25-34
+1673,2025-11-15,US,Referral,25-34
+1674,2025-08-29,Germany,Influencer,25-34
+1675,2025-10-27,UK,Organic Search,25-34
+1676,2025-02-16,Germany,Influencer,45+
+1677,2025-09-21,US,App Store,35-44
+1678,2025-05-09,UK,Paid Social,25-34
+1679,2025-02-21,Australia,Paid Social,45+
+1680,2025-01-18,UK,Paid Social,25-34
+1681,2025-07-02,Canada,Influencer,18-24
+1682,2025-01-25,US,Referral,25-34
+1683,2025-08-22,UK,Organic Search,25-34
+1684,2025-03-23,Australia,App Store,18-24
+1685,2025-03-29,US,Referral,35-44
+1686,2025-05-21,UK,Influencer,18-24
+1687,2025-05-04,US,Referral,35-44
+1688,2025-10-02,Germany,Referral,25-34
+1689,2025-02-13,Canada,Referral,25-34
+1690,2025-08-09,Australia,Paid Social,25-34
+1691,2025-06-26,UK,Paid Social,35-44
+1692,2025-05-02,US,App Store,25-34
+1693,2025-07-03,UK,Influencer,25-34
+1694,2025-01-19,US,Organic Search,25-34
+1695,2025-02-26,UK,Organic Search,45+
+1696,2025-01-06,US,App Store,18-24
+1697,2025-03-18,US,Influencer,18-24
+1698,2025-07-12,US,Organic Search,18-24
+1699,2025-04-03,US,Organic Search,18-24
+1700,2025-05-18,US,Influencer,18-24
+1701,2025-01-24,Australia,App Store,25-34
+1702,2025-05-02,Canada,App Store,25-34
+1703,2025-05-09,Australia,Influencer,25-34
+1704,2025-09-14,US,Paid Social,45+
+1705,2025-07-27,US,Organic Search,18-24
+1706,2025-09-11,UK,App Store,25-34
+1707,2025-03-11,Germany,Influencer,25-34
+1708,2025-09-22,US,Organic Search,35-44
+1709,2025-06-15,UK,Paid Social,25-34
+1710,2025-04-22,US,Referral,25-34
+1711,2025-10-27,US,App Store,25-34
+1712,2025-11-23,Australia,Influencer,18-24
+1713,2025-08-14,US,Referral,45+
+1714,2025-07-23,UK,App Store,45+
+1715,2025-04-16,UK,Paid Social,35-44
+1716,2025-02-28,Germany,Influencer,35-44
+1717,2025-08-03,Germany,App Store,18-24
+1718,2025-05-21,UK,App Store,25-34
+1719,2025-03-29,UK,Organic Search,45+
+1720,2025-02-26,Canada,Paid Social,25-34
+1721,2025-01-07,US,Organic Search,18-24
+1722,2025-08-31,US,Organic Search,45+
+1723,2025-09-15,Canada,App Store,35-44
+1724,2025-10-07,Canada,Paid Social,25-34
+1725,2025-07-13,UK,App Store,18-24
+1726,2025-06-15,US,Referral,35-44
+1727,2025-06-29,US,App Store,18-24
+1728,2025-02-13,Germany,Organic Search,25-34
+1729,2025-02-01,US,App Store,18-24
+1730,2025-02-02,Germany,Organic Search,18-24
+1731,2025-03-24,US,App Store,25-34
+1732,2025-07-09,US,Referral,25-34
+1733,2025-04-23,US,Organic Search,18-24
+1734,2025-08-29,Canada,Organic Search,25-34
+1735,2025-01-10,US,Organic Search,18-24
+1736,2025-05-02,UK,Paid Social,45+
+1737,2025-10-15,US,Organic Search,45+
+1738,2025-05-21,US,App Store,25-34
+1739,2025-02-09,US,Paid Social,35-44
+1740,2025-05-30,UK,Paid Social,35-44
+1741,2025-06-02,US,App Store,18-24
+1742,2025-08-15,UK,Referral,25-34
+1743,2025-10-23,Australia,Organic Search,25-34
+1744,2025-03-21,US,App Store,35-44
+1745,2025-08-24,US,Influencer,25-34
+1746,2025-06-11,Germany,Paid Social,18-24
+1747,2025-06-12,US,Organic Search,18-24
+1748,2025-05-14,Australia,Organic Search,25-34
+1749,2025-04-02,UK,Organic Search,25-34
+1750,2025-03-22,Canada,App Store,25-34
+1751,2025-09-29,Germany,Paid Social,18-24
+1752,2025-10-24,US,Paid Social,25-34
+1753,2025-01-25,US,Influencer,25-34
+1754,2025-03-30,UK,Paid Social,25-34
+1755,2025-11-07,US,App Store,25-34
+1756,2025-09-22,US,Referral,25-34
+1757,2025-11-19,US,Paid Social,35-44
+1758,2025-11-08,UK,App Store,18-24
+1759,2025-02-10,US,App Store,18-24
+1760,2025-10-11,Canada,Paid Social,18-24
+1761,2025-07-01,US,Paid Social,18-24
+1762,2025-06-25,US,Paid Social,35-44
+1763,2025-06-14,US,App Store,25-34
+1764,2025-06-25,US,Organic Search,25-34
+1765,2025-04-02,Australia,Influencer,25-34
+1766,2025-10-08,Australia,App Store,18-24
+1767,2025-09-10,Canada,Influencer,35-44
+1768,2025-01-10,US,Paid Social,25-34
+1769,2025-01-12,US,App Store,18-24
+1770,2025-02-08,US,Paid Social,18-24
+1771,2025-01-13,Germany,Paid Social,35-44
+1772,2025-05-07,US,Influencer,25-34
+1773,2025-02-20,US,Referral,18-24
+1774,2025-09-14,US,Organic Search,25-34
+1775,2025-05-16,UK,Organic Search,18-24
+1776,2025-02-17,US,Paid Social,25-34
+1777,2025-05-12,US,App Store,25-34
+1778,2025-02-21,US,App Store,18-24
+1779,2025-02-03,UK,Organic Search,25-34
+1780,2025-04-29,US,Influencer,45+
+1781,2025-11-11,US,Influencer,25-34
+1782,2025-05-14,US,Referral,25-34
+1783,2025-05-14,US,Organic Search,25-34
+1784,2025-05-21,Canada,Paid Social,18-24
+1785,2025-11-06,US,Influencer,25-34
+1786,2025-03-11,Australia,Referral,18-24
+1787,2025-01-19,US,Paid Social,45+
+1788,2025-02-24,US,Paid Social,18-24
+1789,2025-02-21,US,Paid Social,25-34
+1790,2025-01-21,US,Paid Social,35-44
+1791,2025-10-18,Germany,Paid Social,35-44
+1792,2025-11-21,US,App Store,18-24
+1793,2025-09-03,Canada,Organic Search,35-44
+1794,2025-02-25,Australia,Influencer,18-24
+1795,2025-05-01,US,App Store,18-24
+1796,2025-02-21,UK,Paid Social,45+
+1797,2025-11-17,US,Organic Search,25-34
+1798,2025-11-15,Canada,Organic Search,18-24
+1799,2025-10-10,US,Influencer,35-44
+1800,2025-11-12,US,Referral,25-34
+1801,2025-09-04,Canada,Organic Search,35-44
+1802,2025-08-16,Germany,Paid Social,25-34
+1803,2025-03-23,US,Referral,18-24
+1804,2025-04-15,US,Influencer,35-44
+1805,2025-11-15,US,Paid Social,45+
+1806,2025-04-11,Canada,Influencer,35-44
+1807,2025-03-14,US,Organic Search,25-34
+1808,2025-07-21,Canada,App Store,18-24
+1809,2025-03-28,UK,App Store,25-34
+1810,2025-02-04,US,App Store,25-34
+1811,2025-06-20,US,App Store,35-44
+1812,2025-06-18,Canada,App Store,25-34
+1813,2025-08-18,US,App Store,35-44
+1814,2025-05-28,US,Referral,45+
+1815,2025-08-30,UK,Organic Search,18-24
+1816,2025-08-09,US,App Store,25-34
+1817,2025-10-29,US,Organic Search,35-44
+1818,2025-05-19,US,Organic Search,18-24
+1819,2025-04-17,US,Influencer,18-24
+1820,2025-02-19,US,Organic Search,35-44
+1821,2025-07-18,Canada,Influencer,35-44
+1822,2025-04-29,Australia,Paid Social,25-34
+1823,2025-10-14,Australia,Organic Search,45+
+1824,2025-11-08,US,App Store,45+
+1825,2025-10-29,Canada,Organic Search,25-34
+1826,2025-09-05,Canada,Referral,18-24
+1827,2025-05-20,US,Paid Social,18-24
+1828,2025-08-12,Australia,Referral,25-34
+1829,2025-02-10,US,Paid Social,25-34
+1830,2025-05-16,US,App Store,25-34
+1831,2025-10-29,US,Organic Search,25-34
+1832,2025-05-25,Germany,Paid Social,18-24
+1833,2025-11-01,Australia,App Store,18-24
+1834,2025-08-04,UK,Paid Social,25-34
+1835,2025-02-21,Germany,App Store,35-44
+1836,2025-07-12,Canada,Paid Social,25-34
+1837,2025-02-05,Canada,Referral,25-34
+1838,2025-07-15,UK,App Store,35-44
+1839,2025-05-02,US,Organic Search,25-34
+1840,2025-07-17,Germany,Paid Social,35-44
+1841,2025-02-14,Canada,Paid Social,25-34
+1842,2025-10-24,Australia,Organic Search,25-34
+1843,2025-06-22,UK,App Store,25-34
+1844,2025-01-14,US,Influencer,25-34
+1845,2025-06-08,UK,App Store,18-24
+1846,2025-11-13,US,Referral,25-34
+1847,2025-11-26,Australia,Paid Social,25-34
+1848,2025-09-28,US,App Store,18-24
+1849,2025-05-02,UK,Paid Social,35-44
+1850,2025-05-02,US,Referral,18-24
+1851,2025-11-18,UK,App Store,35-44
+1852,2025-02-23,Australia,Organic Search,35-44
+1853,2025-10-21,Germany,Influencer,18-24
+1854,2025-01-02,US,Paid Social,45+
+1855,2025-10-30,Australia,App Store,35-44
+1856,2025-05-10,US,Organic Search,35-44
+1857,2025-11-05,UK,Influencer,25-34
+1858,2025-03-28,UK,Influencer,25-34
+1859,2025-05-14,Canada,App Store,18-24
+1860,2025-03-10,US,Organic Search,18-24
+1861,2025-05-20,Australia,Referral,35-44
+1862,2025-06-06,US,Paid Social,18-24
+1863,2025-11-09,UK,Influencer,25-34
+1864,2025-04-14,US,Organic Search,45+
+1865,2025-11-14,UK,Paid Social,18-24
+1866,2025-02-07,Australia,Paid Social,18-24
+1867,2025-10-24,Canada,Influencer,25-34
+1868,2025-01-29,Australia,Organic Search,35-44
+1869,2025-06-17,US,Influencer,25-34
+1870,2025-10-11,Canada,Paid Social,25-34
+1871,2025-03-26,UK,Referral,18-24
+1872,2025-10-09,US,App Store,25-34
+1873,2025-05-13,UK,Paid Social,35-44
+1874,2025-02-07,Canada,Referral,45+
+1875,2025-11-09,US,App Store,25-34
+1876,2025-11-26,US,Referral,35-44
+1877,2025-08-28,UK,Paid Social,35-44
+1878,2025-04-18,US,Referral,18-24
+1879,2025-09-09,Germany,Influencer,25-34
+1880,2025-06-22,Australia,Referral,25-34
+1881,2025-08-24,US,App Store,25-34
+1882,2025-01-24,US,App Store,25-34
+1883,2025-09-27,US,Influencer,25-34
+1884,2025-04-26,US,Organic Search,35-44
+1885,2025-10-27,Germany,Influencer,25-34
+1886,2025-05-02,US,Organic Search,45+
+1887,2025-05-30,US,App Store,25-34
+1888,2025-04-14,US,App Store,25-34
+1889,2025-08-29,US,Paid Social,18-24
+1890,2025-06-16,Canada,Paid Social,45+
+1891,2025-05-29,US,Paid Social,45+
+1892,2025-07-22,US,App Store,25-34
+1893,2025-10-22,Australia,Paid Social,25-34
+1894,2025-02-01,US,Organic Search,35-44
+1895,2025-10-31,US,Organic Search,18-24
+1896,2025-03-01,US,Organic Search,18-24
+1897,2025-09-23,Canada,App Store,25-34
+1898,2025-07-01,US,Influencer,25-34
+1899,2025-08-27,US,App Store,18-24
+1900,2025-09-13,US,Paid Social,18-24
+1901,2025-07-27,UK,App Store,18-24
+1902,2025-10-12,Germany,Influencer,45+
+1903,2025-05-14,US,Organic Search,35-44
+1904,2025-05-15,UK,Influencer,25-34
+1905,2025-10-11,US,Influencer,25-34
+1906,2025-11-10,US,App Store,45+
+1907,2025-09-07,US,Paid Social,35-44
+1908,2025-10-06,Canada,App Store,18-24
+1909,2025-07-22,Germany,Referral,18-24
+1910,2025-03-06,Australia,Paid Social,45+
+1911,2025-10-10,UK,Organic Search,35-44
+1912,2025-04-30,US,Referral,18-24
+1913,2025-06-27,US,Paid Social,45+
+1914,2025-11-04,UK,Referral,35-44
+1915,2025-11-02,Germany,Paid Social,25-34
+1916,2025-01-24,US,Paid Social,25-34
+1917,2025-03-15,US,Referral,18-24
+1918,2025-09-07,Australia,App Store,35-44
+1919,2025-03-31,UK,App Store,25-34
+1920,2025-09-24,Canada,App Store,18-24
+1921,2025-09-23,US,Influencer,25-34
+1922,2025-08-24,US,App Store,35-44
+1923,2025-06-21,US,Influencer,18-24
+1924,2025-05-31,Germany,Organic Search,35-44
+1925,2025-08-07,Germany,Referral,25-34
+1926,2025-10-02,US,Influencer,35-44
+1927,2025-09-17,US,Paid Social,25-34
+1928,2025-04-05,Australia,Paid Social,35-44
+1929,2025-09-16,Canada,Organic Search,25-34
+1930,2025-03-30,US,App Store,18-24
+1931,2025-03-24,US,Paid Social,18-24
+1932,2025-10-06,US,Referral,18-24
+1933,2025-02-27,US,Organic Search,18-24
+1934,2025-03-06,US,Organic Search,45+
+1935,2025-07-19,UK,Paid Social,45+
+1936,2025-07-27,UK,Paid Social,18-24
+1937,2025-02-06,US,Paid Social,25-34
+1938,2025-09-03,Australia,App Store,35-44
+1939,2025-08-03,US,Paid Social,25-34
+1940,2025-08-08,Canada,App Store,25-34
+1941,2025-03-18,Germany,App Store,25-34
+1942,2025-07-26,UK,Referral,35-44
+1943,2025-11-22,UK,Paid Social,25-34
+1944,2025-04-07,UK,Influencer,18-24
+1945,2025-02-12,US,Referral,18-24
+1946,2025-04-10,Australia,App Store,25-34
+1947,2025-10-23,Australia,Organic Search,18-24
+1948,2025-11-27,UK,Organic Search,25-34
+1949,2025-09-06,US,App Store,18-24
+1950,2025-09-02,US,App Store,35-44
+1951,2025-01-22,Germany,Referral,45+
+1952,2025-01-13,US,Referral,35-44
+1953,2025-11-11,US,App Store,25-34
+1954,2025-08-27,UK,Influencer,25-34
+1955,2025-02-11,Australia,App Store,45+
+1956,2025-08-06,UK,Paid Social,18-24
+1957,2025-05-04,Australia,Organic Search,18-24
+1958,2025-01-08,UK,Paid Social,18-24
+1959,2025-09-23,Canada,Referral,18-24
+1960,2025-07-14,UK,Organic Search,25-34
+1961,2025-03-12,Germany,Influencer,35-44
+1962,2025-10-20,US,Influencer,35-44
+1963,2025-04-06,Australia,App Store,25-34
+1964,2025-06-17,US,Paid Social,25-34
+1965,2025-06-26,Germany,Referral,25-34
+1966,2025-08-07,US,Organic Search,25-34
+1967,2025-04-28,Canada,Organic Search,25-34
+1968,2025-11-22,Canada,Paid Social,35-44
+1969,2025-05-21,US,App Store,18-24
+1970,2025-10-03,US,Organic Search,18-24
+1971,2025-10-13,Canada,Organic Search,45+
+1972,2025-01-12,US,Referral,35-44
+1973,2025-10-17,US,App Store,25-34
+1974,2025-01-09,Australia,Paid Social,18-24
+1975,2025-07-23,US,Organic Search,35-44
+1976,2025-01-20,US,Paid Social,45+
+1977,2025-07-02,US,App Store,45+
+1978,2025-05-29,US,Paid Social,45+
+1979,2025-10-11,US,Referral,35-44
+1980,2025-03-12,US,Paid Social,45+
+1981,2025-01-08,UK,Paid Social,25-34
+1982,2025-02-09,US,App Store,18-24
+1983,2025-04-02,US,Referral,35-44
+1984,2025-06-03,Germany,Referral,18-24
+1985,2025-10-24,US,App Store,18-24
+1986,2025-03-11,Canada,App Store,35-44
+1987,2025-02-27,US,Organic Search,25-34
+1988,2025-05-12,UK,Paid Social,25-34
+1989,2025-10-06,UK,Organic Search,18-24
+1990,2025-07-31,US,Paid Social,35-44
+1991,2025-04-28,US,App Store,25-34
+1992,2025-11-13,US,Referral,25-34
+1993,2025-06-02,Germany,Influencer,18-24
+1994,2025-10-16,UK,App Store,18-24
+1995,2025-08-30,Canada,App Store,18-24
+1996,2025-09-13,US,Organic Search,18-24
+1997,2025-11-25,US,Influencer,25-34
+1998,2025-11-09,Germany,Paid Social,35-44
+1999,2025-02-12,US,Paid Social,25-34
+2000,2025-05-12,UK,Paid Social,25-34
+2001,2025-03-05,Canada,Organic Search,35-44
+2002,2025-07-20,Germany,App Store,35-44
+2003,2025-01-03,Canada,Referral,35-44
+2004,2025-09-13,Canada,App Store,45+
+2005,2025-11-14,US,App Store,35-44
+2006,2025-10-09,US,Paid Social,25-34
+2007,2025-05-16,US,App Store,18-24
+2008,2025-11-21,US,App Store,35-44
+2009,2025-07-25,Germany,Referral,18-24
+2010,2025-07-15,US,App Store,25-34
+2011,2025-11-01,Canada,Paid Social,25-34
+2012,2025-11-05,US,Referral,35-44
+2013,2025-10-28,Canada,Paid Social,25-34
+2014,2025-09-09,US,Paid Social,18-24
+2015,2025-01-16,Germany,App Store,25-34
+2016,2025-04-02,Germany,Organic Search,25-34
+2017,2025-07-06,Canada,App Store,35-44
+2018,2025-08-05,US,Paid Social,18-24
+2019,2025-09-18,UK,App Store,18-24
+2020,2025-05-22,US,Paid Social,25-34
+2021,2025-10-22,US,App Store,18-24
+2022,2025-05-25,Germany,Paid Social,45+
+2023,2025-06-04,Australia,App Store,18-24
+2024,2025-03-02,US,Paid Social,18-24
+2025,2025-03-13,Canada,Organic Search,25-34
+2026,2025-10-02,Canada,Organic Search,18-24
+2027,2025-10-14,US,Paid Social,18-24
+2028,2025-06-12,UK,Referral,35-44
+2029,2025-08-02,US,Referral,45+
+2030,2025-04-23,US,App Store,18-24
+2031,2025-02-13,Canada,Organic Search,18-24
+2032,2025-05-17,Australia,Paid Social,35-44
+2033,2025-03-16,Germany,Paid Social,25-34
+2034,2025-03-17,UK,Referral,35-44
+2035,2025-05-08,UK,Referral,35-44
+2036,2025-11-04,US,Influencer,25-34
+2037,2025-07-30,US,App Store,25-34
+2038,2025-05-04,UK,Referral,35-44
+2039,2025-05-26,US,App Store,25-34
+2040,2025-02-08,Germany,App Store,25-34
+2041,2025-06-06,US,Referral,25-34
+2042,2025-06-17,UK,App Store,18-24
+2043,2025-01-22,Canada,App Store,18-24
+2044,2025-01-09,US,Referral,18-24
+2045,2025-08-27,US,Influencer,18-24
+2046,2025-10-18,US,App Store,18-24
+2047,2025-08-21,US,Paid Social,25-34
+2048,2025-01-25,US,Organic Search,35-44
+2049,2025-01-25,US,Paid Social,25-34
+2050,2025-07-14,UK,Organic Search,25-34
+2051,2025-07-02,US,Paid Social,25-34
+2052,2025-10-28,Australia,Referral,25-34
+2053,2025-04-25,US,Organic Search,35-44
+2054,2025-08-25,US,Organic Search,45+
+2055,2025-08-29,UK,Influencer,25-34
+2056,2025-02-23,UK,Paid Social,25-34
+2057,2025-03-18,Germany,App Store,25-34
+2058,2025-10-28,Germany,Influencer,25-34
+2059,2025-02-14,US,App Store,18-24
+2060,2025-07-22,US,App Store,45+
+2061,2025-05-28,Australia,Paid Social,35-44
+2062,2025-06-07,US,Paid Social,18-24
+2063,2025-11-06,Canada,Paid Social,25-34
+2064,2025-10-28,Canada,Paid Social,35-44
+2065,2025-02-27,Canada,Referral,45+
+2066,2025-02-23,US,Influencer,35-44
+2067,2025-08-09,US,App Store,45+
+2068,2025-02-13,US,Referral,25-34
+2069,2025-05-31,Germany,App Store,35-44
+2070,2025-05-21,US,Paid Social,25-34
+2071,2025-03-03,UK,Influencer,25-34
+2072,2025-11-13,Canada,Influencer,25-34
+2073,2025-01-03,US,Paid Social,18-24
+2074,2025-10-10,US,Referral,18-24
+2075,2025-04-05,Germany,App Store,25-34
+2076,2025-05-23,Canada,App Store,18-24
+2077,2025-06-23,UK,Influencer,25-34
+2078,2025-06-29,Australia,Organic Search,25-34
+2079,2025-01-27,US,Referral,25-34
+2080,2025-11-26,US,Paid Social,18-24
+2081,2025-02-05,US,Referral,18-24
+2082,2025-04-15,US,Organic Search,25-34
+2083,2025-10-11,UK,Referral,25-34
+2084,2025-01-12,US,Paid Social,25-34
+2085,2025-08-29,US,Paid Social,35-44
+2086,2025-08-09,UK,Organic Search,18-24
+2087,2025-11-25,US,Influencer,25-34
+2088,2025-11-07,Canada,App Store,25-34
+2089,2025-06-12,UK,App Store,45+
+2090,2025-11-06,US,App Store,45+
+2091,2025-09-14,Germany,Organic Search,25-34
+2092,2025-04-10,Canada,Organic Search,18-24
+2093,2025-06-04,UK,Paid Social,35-44
+2094,2025-09-08,UK,Influencer,25-34
+2095,2025-04-25,Germany,Organic Search,18-24
+2096,2025-01-15,US,Organic Search,35-44
+2097,2025-09-23,UK,Paid Social,25-34
+2098,2025-06-11,Germany,Referral,45+
+2099,2025-05-18,US,Organic Search,25-34
+2100,2025-10-10,US,Influencer,25-34
+2101,2025-01-14,Germany,App Store,35-44
+2102,2025-07-13,US,Organic Search,45+
+2103,2025-08-20,US,Influencer,45+
+2104,2025-07-14,UK,Paid Social,25-34
+2105,2025-03-16,Germany,Referral,25-34
+2106,2025-11-08,US,Paid Social,18-24
+2107,2025-04-25,Germany,Paid Social,45+
+2108,2025-10-04,US,Paid Social,18-24
+2109,2025-05-19,US,Organic Search,45+
+2110,2025-07-29,UK,Influencer,35-44
+2111,2025-05-04,Germany,Influencer,18-24
+2112,2025-08-12,Australia,Organic Search,35-44
+2113,2025-06-27,UK,App Store,18-24
+2114,2025-09-29,UK,App Store,45+
+2115,2025-07-05,Canada,App Store,25-34
+2116,2025-11-19,Canada,Paid Social,25-34
+2117,2025-05-18,US,Influencer,45+
+2118,2025-10-22,Australia,Paid Social,18-24
+2119,2025-11-12,Germany,App Store,18-24
+2120,2025-11-25,Germany,Influencer,25-34
+2121,2025-03-04,Germany,Organic Search,18-24
+2122,2025-09-25,US,Paid Social,25-34
+2123,2025-01-05,Australia,Paid Social,25-34
+2124,2025-03-11,Germany,Paid Social,35-44
+2125,2025-07-28,UK,Referral,25-34
+2126,2025-09-07,US,Referral,45+
+2127,2025-02-26,Australia,Influencer,18-24
+2128,2025-07-30,US,Paid Social,35-44
+2129,2025-10-31,Germany,App Store,18-24
+2130,2025-03-06,Canada,Paid Social,25-34
+2131,2025-02-18,Australia,Referral,18-24
+2132,2025-04-09,UK,Organic Search,25-34
+2133,2025-04-20,US,App Store,45+
+2134,2025-07-11,US,Referral,25-34
+2135,2025-04-09,UK,Organic Search,25-34
+2136,2025-08-08,US,Paid Social,45+
+2137,2025-03-15,Canada,Paid Social,18-24
+2138,2025-08-01,US,App Store,18-24
+2139,2025-11-06,US,Organic Search,35-44
+2140,2025-03-04,Australia,Referral,18-24
+2141,2025-07-09,Canada,Organic Search,18-24
+2142,2025-03-07,Germany,Organic Search,35-44
+2143,2025-10-23,US,Referral,45+
+2144,2025-06-07,US,Organic Search,18-24
+2145,2025-03-17,Germany,Organic Search,25-34
+2146,2025-07-04,Germany,Organic Search,35-44
+2147,2025-01-14,US,Paid Social,35-44
+2148,2025-03-24,Germany,Paid Social,35-44
+2149,2025-05-06,Canada,Paid Social,18-24
+2150,2025-02-19,Canada,Organic Search,18-24
+2151,2025-08-25,Canada,Organic Search,18-24
+2152,2025-10-11,US,Influencer,25-34
+2153,2025-02-23,US,App Store,18-24
+2154,2025-09-18,US,Paid Social,18-24
+2155,2025-09-03,Australia,Paid Social,18-24
+2156,2025-04-15,UK,Organic Search,18-24
+2157,2025-05-04,Germany,Influencer,35-44
+2158,2025-07-27,US,Organic Search,35-44
+2159,2025-09-13,US,Referral,18-24
+2160,2025-08-18,US,Paid Social,25-34
+2161,2025-10-20,Germany,App Store,18-24
+2162,2025-02-07,Australia,Organic Search,25-34
+2163,2025-05-01,US,Influencer,35-44
+2164,2025-02-26,Australia,Referral,35-44
+2165,2025-04-23,UK,App Store,18-24
+2166,2025-11-18,US,Referral,25-34
+2167,2025-08-31,Canada,App Store,35-44
+2168,2025-04-23,US,Organic Search,18-24
+2169,2025-09-24,US,Organic Search,45+
+2170,2025-11-25,US,App Store,18-24
+2171,2025-01-21,US,App Store,25-34
+2172,2025-06-30,Canada,App Store,45+
+2173,2025-05-26,Canada,Referral,18-24
+2174,2025-10-12,US,Organic Search,18-24
+2175,2025-01-18,UK,Organic Search,18-24
+2176,2025-08-27,US,Organic Search,25-34
+2177,2025-05-15,US,App Store,35-44
+2178,2025-09-23,UK,Influencer,45+
+2179,2025-03-30,US,Organic Search,25-34
+2180,2025-01-16,UK,Paid Social,18-24
+2181,2025-02-19,UK,Influencer,45+
+2182,2025-04-18,UK,App Store,35-44
+2183,2025-04-24,UK,Referral,18-24
+2184,2025-07-06,US,Referral,45+
+2185,2025-11-07,UK,App Store,18-24
+2186,2025-10-26,US,Paid Social,25-34
+2187,2025-06-15,UK,Influencer,18-24
+2188,2025-07-20,Canada,Organic Search,25-34
+2189,2025-06-15,UK,Referral,45+
+2190,2025-03-31,Australia,Organic Search,25-34
+2191,2025-01-26,Germany,Organic Search,25-34
+2192,2025-04-02,Australia,App Store,25-34
+2193,2025-07-21,Australia,App Store,35-44
+2194,2025-06-08,US,Paid Social,18-24
+2195,2025-10-04,US,Organic Search,18-24
+2196,2025-02-01,US,Organic Search,18-24
+2197,2025-05-31,US,Organic Search,18-24
+2198,2025-07-29,US,App Store,25-34
+2199,2025-09-21,US,Paid Social,18-24
+2200,2025-05-09,Canada,Influencer,35-44
+2201,2025-03-12,US,Paid Social,35-44
+2202,2025-04-28,US,App Store,18-24
+2203,2025-03-20,Australia,Organic Search,45+
+2204,2025-02-07,US,Influencer,35-44
+2205,2025-08-23,US,Influencer,25-34
+2206,2025-03-15,US,Paid Social,25-34
+2207,2025-08-01,UK,Paid Social,45+
+2208,2025-11-25,Australia,App Store,18-24
+2209,2025-07-25,US,Organic Search,18-24
+2210,2025-10-01,Canada,Organic Search,35-44
+2211,2025-03-11,US,Organic Search,25-34
+2212,2025-01-31,UK,Referral,25-34
+2213,2025-10-01,UK,Organic Search,25-34
+2214,2025-01-23,US,Organic Search,18-24
+2215,2025-01-09,Germany,App Store,35-44
+2216,2025-01-05,Canada,App Store,18-24
+2217,2025-05-04,Australia,Organic Search,45+
+2218,2025-08-15,Canada,Paid Social,25-34
+2219,2025-09-05,Canada,Paid Social,25-34
+2220,2025-08-26,UK,Paid Social,35-44
+2221,2025-01-15,US,Organic Search,25-34
+2222,2025-01-25,UK,Organic Search,45+
+2223,2025-06-26,US,App Store,25-34
+2224,2025-02-08,UK,Organic Search,18-24
+2225,2025-07-22,Germany,Referral,35-44
+2226,2025-11-19,Germany,Organic Search,25-34
+2227,2025-06-20,Canada,Referral,35-44
+2228,2025-06-27,UK,App Store,25-34
+2229,2025-10-11,US,Paid Social,35-44
+2230,2025-11-09,US,Influencer,18-24
+2231,2025-11-19,Canada,Paid Social,45+
+2232,2025-08-27,Australia,Referral,35-44
+2233,2025-09-18,Australia,Paid Social,25-34
+2234,2025-11-17,US,Influencer,45+
+2235,2025-11-06,Germany,Influencer,25-34
+2236,2025-10-07,Australia,App Store,25-34
+2237,2025-01-10,US,App Store,18-24
+2238,2025-04-28,US,Influencer,18-24
+2239,2025-06-21,Canada,Referral,25-34
+2240,2025-08-26,UK,Organic Search,18-24
+2241,2025-03-06,UK,App Store,25-34
+2242,2025-03-31,UK,Organic Search,45+
+2243,2025-03-27,US,Referral,18-24
+2244,2025-05-23,Canada,App Store,35-44
+2245,2025-09-07,UK,App Store,25-34
+2246,2025-06-03,Canada,App Store,35-44
+2247,2025-08-24,US,Influencer,18-24
+2248,2025-06-07,US,Paid Social,18-24
+2249,2025-07-02,US,Referral,45+
+2250,2025-05-19,US,Paid Social,18-24
+2251,2025-08-31,US,App Store,18-24
+2252,2025-08-03,US,Influencer,18-24
+2253,2025-07-05,Australia,App Store,35-44
+2254,2025-02-15,US,Organic Search,25-34
+2255,2025-09-27,US,Paid Social,25-34
+2256,2025-04-30,US,Paid Social,35-44
+2257,2025-05-28,US,App Store,18-24
+2258,2025-02-24,Germany,Organic Search,18-24
+2259,2025-10-11,US,Paid Social,35-44
+2260,2025-03-27,US,Paid Social,35-44
+2261,2025-09-25,Australia,Organic Search,25-34
+2262,2025-03-21,US,App Store,35-44
+2263,2025-02-23,Germany,Paid Social,25-34
+2264,2025-02-12,US,Paid Social,18-24
+2265,2025-07-28,UK,Paid Social,25-34
+2266,2025-03-02,Germany,App Store,35-44
+2267,2025-11-10,UK,App Store,25-34
+2268,2025-11-11,UK,App Store,25-34
+2269,2025-09-08,Canada,Paid Social,35-44
+2270,2025-06-18,Australia,Paid Social,18-24
+2271,2025-08-02,Germany,Influencer,18-24
+2272,2025-10-05,US,Influencer,25-34
+2273,2025-11-19,US,Paid Social,25-34
+2274,2025-06-01,Germany,App Store,25-34
+2275,2025-08-21,US,Referral,25-34
+2276,2025-05-11,US,Influencer,18-24
+2277,2025-09-30,US,Organic Search,25-34
+2278,2025-09-16,Germany,Referral,18-24
+2279,2025-02-24,Australia,Referral,25-34
+2280,2025-02-16,UK,Referral,18-24
+2281,2025-02-16,US,Paid Social,25-34
+2282,2025-06-12,Australia,Organic Search,35-44
+2283,2025-07-12,US,Organic Search,45+
+2284,2025-07-19,Australia,App Store,35-44
+2285,2025-10-20,UK,Paid Social,35-44
+2286,2025-05-16,US,Organic Search,25-34
+2287,2025-02-17,US,Organic Search,18-24
+2288,2025-08-11,US,Organic Search,18-24
+2289,2025-02-08,Australia,Referral,25-34
+2290,2025-04-01,Canada,Paid Social,45+
+2291,2025-05-14,US,Organic Search,35-44
+2292,2025-07-13,Canada,Organic Search,45+
+2293,2025-09-13,Canada,Referral,35-44
+2294,2025-06-26,US,Paid Social,18-24
+2295,2025-07-04,Australia,Organic Search,18-24
+2296,2025-06-07,UK,Referral,18-24
+2297,2025-11-11,UK,Organic Search,18-24
+2298,2025-09-16,US,App Store,18-24
+2299,2025-05-21,Australia,Organic Search,25-34
+2300,2025-10-19,Australia,Paid Social,45+
+2301,2025-08-03,US,Paid Social,18-24
+2302,2025-03-30,US,App Store,35-44
+2303,2025-08-13,US,Referral,35-44
+2304,2025-11-06,Germany,Organic Search,35-44
+2305,2025-11-09,Germany,Referral,18-24
+2306,2025-05-07,Australia,App Store,35-44
+2307,2025-08-23,US,Paid Social,35-44
+2308,2025-06-11,Canada,Paid Social,18-24
+2309,2025-11-24,Canada,Referral,35-44
+2310,2025-04-02,US,Referral,35-44
+2311,2025-06-30,UK,Organic Search,25-34
+2312,2025-03-26,US,Organic Search,18-24
+2313,2025-06-13,US,Referral,25-34
+2314,2025-08-06,UK,Referral,35-44
+2315,2025-04-13,Australia,App Store,45+
+2316,2025-05-24,US,App Store,18-24
+2317,2025-04-12,Canada,Organic Search,35-44
+2318,2025-02-05,Australia,Organic Search,25-34
+2319,2025-03-25,US,Influencer,18-24
+2320,2025-07-26,UK,App Store,35-44
+2321,2025-01-05,Canada,Paid Social,18-24
+2322,2025-09-07,Australia,Organic Search,35-44
+2323,2025-11-12,Canada,App Store,25-34
+2324,2025-05-15,US,Paid Social,25-34
+2325,2025-01-18,Canada,App Store,25-34
+2326,2025-01-16,US,Organic Search,18-24
+2327,2025-05-26,UK,Referral,18-24
+2328,2025-02-01,US,Paid Social,35-44
+2329,2025-04-19,Australia,Organic Search,25-34
+2330,2025-07-09,Canada,Referral,18-24
+2331,2025-11-18,UK,Organic Search,18-24
+2332,2025-01-17,Canada,Referral,25-34
+2333,2025-05-24,US,Organic Search,25-34
+2334,2025-05-25,UK,App Store,45+
+2335,2025-07-12,US,Paid Social,18-24
+2336,2025-10-22,Canada,Organic Search,25-34
+2337,2025-02-13,UK,Organic Search,25-34
+2338,2025-11-18,US,Organic Search,35-44
+2339,2025-04-30,US,App Store,18-24
+2340,2025-03-15,UK,Organic Search,35-44
+2341,2025-10-30,US,Influencer,18-24
+2342,2025-05-16,UK,App Store,45+
+2343,2025-01-27,US,Referral,25-34
+2344,2025-07-13,Australia,Paid Social,18-24
+2345,2025-06-02,Canada,Organic Search,25-34
+2346,2025-01-01,Australia,Paid Social,18-24
+2347,2025-08-26,US,Paid Social,35-44
+2348,2025-03-30,US,Referral,35-44
+2349,2025-02-21,Germany,Influencer,18-24
+2350,2025-10-22,Australia,Influencer,45+
+2351,2025-05-22,Germany,Referral,18-24
+2352,2025-06-10,UK,App Store,25-34
+2353,2025-11-17,US,Organic Search,45+
+2354,2025-10-19,Germany,Influencer,25-34
+2355,2025-06-03,US,App Store,18-24
+2356,2025-08-29,US,Influencer,45+
+2357,2025-11-14,US,Referral,18-24
+2358,2025-05-30,US,Organic Search,45+
+2359,2025-08-10,Canada,Referral,25-34
+2360,2025-01-14,US,Influencer,18-24
+2361,2025-11-05,US,Organic Search,35-44
+2362,2025-02-26,US,Referral,25-34
+2363,2025-02-25,UK,Organic Search,18-24
+2364,2025-05-10,US,Influencer,25-34
+2365,2025-03-18,US,Organic Search,45+
+2366,2025-04-21,Australia,Organic Search,25-34
+2367,2025-09-24,UK,App Store,35-44
+2368,2025-04-20,US,Organic Search,35-44
+2369,2025-03-17,Germany,Organic Search,25-34
+2370,2025-01-19,US,Organic Search,25-34
+2371,2025-01-12,Australia,Referral,18-24
+2372,2025-09-20,US,Organic Search,18-24
+2373,2025-10-28,Germany,Paid Social,25-34
+2374,2025-04-09,UK,Paid Social,25-34
+2375,2025-09-01,UK,Referral,18-24
+2376,2025-07-25,Germany,Organic Search,45+
+2377,2025-03-22,UK,App Store,25-34
+2378,2025-09-07,US,Influencer,35-44
+2379,2025-09-19,Canada,Organic Search,18-24
+2380,2025-03-07,US,Paid Social,45+
+2381,2025-05-13,US,Organic Search,18-24
+2382,2025-07-07,Australia,Referral,25-34
+2383,2025-09-03,US,Referral,18-24
+2384,2025-05-28,UK,App Store,25-34
+2385,2025-11-02,US,App Store,35-44
+2386,2025-08-03,US,App Store,25-34
+2387,2025-03-08,Canada,Referral,35-44
+2388,2025-03-02,Canada,App Store,35-44
+2389,2025-11-13,US,Influencer,25-34
+2390,2025-05-20,Canada,Organic Search,45+
+2391,2025-03-30,UK,Influencer,35-44
+2392,2025-06-03,US,Paid Social,18-24
+2393,2025-01-09,Germany,App Store,18-24
+2394,2025-10-16,Germany,Referral,25-34
+2395,2025-02-11,US,App Store,35-44
+2396,2025-01-21,Australia,Organic Search,35-44
+2397,2025-10-25,US,Organic Search,18-24
+2398,2025-04-07,Australia,App Store,18-24
+2399,2025-10-20,US,Paid Social,35-44
+2400,2025-06-19,US,Referral,18-24
+2401,2025-07-15,Canada,App Store,35-44
+2402,2025-06-28,Australia,Referral,25-34
+2403,2025-09-07,Canada,Referral,25-34
+2404,2025-05-12,UK,Paid Social,35-44
+2405,2025-11-17,US,Paid Social,25-34
+2406,2025-04-22,UK,App Store,25-34
+2407,2025-11-22,Australia,Organic Search,18-24
+2408,2025-07-07,Canada,Organic Search,35-44
+2409,2025-04-05,UK,Referral,35-44
+2410,2025-10-22,US,Influencer,18-24
+2411,2025-06-21,Australia,Organic Search,35-44
+2412,2025-09-15,US,Organic Search,25-34
+2413,2025-01-11,UK,App Store,25-34
+2414,2025-04-25,UK,Referral,25-34
+2415,2025-10-05,US,Referral,35-44
+2416,2025-04-28,US,Paid Social,35-44
+2417,2025-04-05,UK,Influencer,25-34
+2418,2025-02-17,US,App Store,18-24
+2419,2025-09-23,US,Influencer,35-44
+2420,2025-05-03,US,Paid Social,25-34
+2421,2025-05-25,US,Influencer,25-34
+2422,2025-05-08,UK,Referral,35-44
+2423,2025-10-06,Canada,Organic Search,25-34
+2424,2025-07-03,Germany,Influencer,35-44
+2425,2025-07-31,US,Paid Social,18-24
+2426,2025-10-11,US,Paid Social,18-24
+2427,2025-10-20,US,App Store,18-24
+2428,2025-09-26,US,Influencer,25-34
+2429,2025-11-12,UK,Organic Search,18-24
+2430,2025-09-01,US,Organic Search,25-34
+2431,2025-05-07,UK,Paid Social,18-24
+2432,2025-06-19,Germany,App Store,25-34
+2433,2025-03-04,UK,Referral,25-34
+2434,2025-09-07,Australia,Organic Search,25-34
+2435,2025-11-21,US,Paid Social,25-34
+2436,2025-02-13,US,Organic Search,18-24
+2437,2025-11-16,Germany,Referral,25-34
+2438,2025-01-02,US,Referral,35-44
+2439,2025-03-31,Germany,Referral,35-44
+2440,2025-05-03,UK,Referral,25-34
+2441,2025-08-01,Canada,Organic Search,35-44
+2442,2025-02-17,US,Organic Search,18-24
+2443,2025-09-29,Australia,Organic Search,35-44
+2444,2025-07-27,US,Organic Search,18-24
+2445,2025-10-26,US,Referral,25-34
+2446,2025-11-23,UK,App Store,18-24
+2447,2025-01-26,US,Influencer,45+
+2448,2025-05-22,US,Organic Search,45+
+2449,2025-09-27,Australia,Paid Social,25-34
+2450,2025-02-06,Canada,Referral,18-24
+2451,2025-05-12,Canada,Organic Search,45+
+2452,2025-07-17,Australia,App Store,45+
+2453,2025-06-29,Canada,Organic Search,45+
+2454,2025-07-19,Canada,Referral,18-24
+2455,2025-05-22,UK,Organic Search,35-44
+2456,2025-09-02,UK,Organic Search,25-34
+2457,2025-06-29,UK,Referral,18-24
+2458,2025-11-13,US,App Store,25-34
+2459,2025-11-22,US,Referral,18-24
+2460,2025-09-06,Australia,Paid Social,35-44
+2461,2025-01-04,UK,Organic Search,45+
+2462,2025-09-13,UK,Paid Social,45+
+2463,2025-11-03,UK,Organic Search,25-34
+2464,2025-09-10,US,Paid Social,25-34
+2465,2025-07-10,US,Organic Search,25-34
+2466,2025-01-27,Canada,Paid Social,35-44
+2467,2025-05-15,US,Influencer,25-34
+2468,2025-11-05,Germany,Organic Search,25-34
+2469,2025-01-22,US,Organic Search,25-34
+2470,2025-11-11,US,Influencer,25-34
+2471,2025-04-13,Canada,Organic Search,18-24
+2472,2025-09-23,US,Organic Search,35-44
+2473,2025-03-06,UK,Paid Social,35-44
+2474,2025-07-28,US,Organic Search,35-44
+2475,2025-10-20,Australia,Organic Search,35-44
+2476,2025-04-16,Canada,Organic Search,25-34
+2477,2025-11-08,UK,App Store,25-34
+2478,2025-11-25,US,Organic Search,18-24
+2479,2025-06-20,Canada,Referral,18-24
+2480,2025-08-12,Australia,Influencer,25-34
+2481,2025-07-31,Canada,App Store,35-44
+2482,2025-06-15,Canada,Paid Social,18-24
+2483,2025-10-25,Australia,Paid Social,18-24
+2484,2025-10-22,UK,Organic Search,35-44
+2485,2025-11-26,US,Referral,35-44
+2486,2025-02-18,Canada,Referral,25-34
+2487,2025-10-20,US,Referral,25-34
+2488,2025-04-29,US,Organic Search,25-34
+2489,2025-05-12,Canada,App Store,35-44
+2490,2025-02-07,US,App Store,18-24
+2491,2025-11-01,US,Paid Social,18-24
+2492,2025-04-15,US,Paid Social,18-24
+2493,2025-06-14,US,Referral,25-34
+2494,2025-08-26,US,Organic Search,25-34
+2495,2025-11-18,UK,Organic Search,25-34
+2496,2025-05-13,US,Influencer,25-34
+2497,2025-04-11,Germany,Organic Search,25-34
+2498,2025-08-17,UK,Influencer,25-34
+2499,2025-08-04,UK,Organic Search,45+
+2500,2025-10-15,US,Influencer,25-34

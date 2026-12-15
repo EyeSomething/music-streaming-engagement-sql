@@ -1,0 +1,5 @@
+plan_id,plan_name,monthly_price,ad_supported
+1,Free,0.0,1
+2,Student,5.99,0
+3,Individual,10.99,0
+4,Family,16.99,0

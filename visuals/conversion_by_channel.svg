@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380">
+<rect width="100%" height="100%" fill="#0f172a" rx="12"/>
+<text x="36" y="34" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Free-to-Paid Conversion Rate by Acquisition Channel</text>
+<text x="36" y="54" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">PulseStream — 2,500 Signups in 2025</text>
+<text x="143" y="104.4" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Referral</text>
+<rect x="155" y="84.6" width="508.7" height="31.7" rx="5" fill="#a78bfa"/>
+<text x="671.7" y="104.4" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">50.0%</text>
+<text x="143" y="157.2" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Organic Search</text>
+<rect x="155" y="137.4" width="393.4" height="31.7" rx="5" fill="#a78bfa"/>
+<text x="556.4" y="157.2" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">38.7%</text>
+<text x="143" y="210.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">App Store</text>
+<rect x="155" y="190.2" width="307.7" height="31.7" rx="5" fill="#a78bfa"/>
+<text x="470.7" y="210.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">30.2%</text>
+<text x="143" y="262.8" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Influencer</text>
+<rect x="155" y="243.0" width="268.9" height="31.7" rx="5" fill="#a78bfa"/>
+<text x="431.9" y="262.8" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">26.4%</text>
+<text x="143" y="315.6" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Paid Social</text>
+<rect x="155" y="295.8" width="202.9" height="31.7" rx="5" fill="#a78bfa"/>
+<text x="365.9" y="315.6" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">19.9%</text>
+</svg>

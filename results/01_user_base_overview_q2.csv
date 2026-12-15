@@ -1,0 +1,5 @@
+plan_name,monthly_price,total_subscriptions,active_subs,churned_subs,churn_rate_pct
+Free,0.0,2500,1684,816,32.64
+Student,5.99,158,118,40,25.32
+Individual,10.99,457,370,87,19.04
+Family,16.99,201,172,29,14.43
